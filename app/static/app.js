@@ -8,6 +8,7 @@ const state = {
   running: false,
   bubble: null,
   timeline: null,
+  pending: null,
 };
 
 const el = (tag, cls, text) => {
@@ -35,6 +36,7 @@ async function boot() {
 
   renderTasks();
   renderScore([]);
+  $('run-all').disabled = true;
   connect();
 
   $('run-all').onclick = () => run('all');
@@ -48,6 +50,15 @@ function connect() {
   const ws = new WebSocket(`${proto}://${location.host}/ws`);
   state.ws = ws;
   ws.onmessage = (event) => handle(JSON.parse(event.data));
+  ws.onopen = () => {
+    $('run-all').disabled = false;
+    $('run-all').textContent = 'Uruchom wszystkie';
+    if (state.pending) {
+      const target = state.pending;
+      state.pending = null;
+      run(target);
+    }
+  };
   ws.onclose = () => {
     state.running = false;
     toggleButtons();
@@ -88,7 +99,13 @@ function setStatus(id, cls, mark) {
 }
 
 function run(target) {
-  if (!state.ws || state.ws.readyState !== WebSocket.OPEN || state.running) return;
+  if (state.running) return;
+  if (!state.ws || state.ws.readyState !== WebSocket.OPEN) {
+    state.pending = target;           // clicked before the socket opened
+    $('run-all').textContent = 'Łączę…';
+    return;
+  }
+  $('run-all').textContent = 'Uruchom wszystkie';
   state.running = true;
   state.rows.clear();
   toggleButtons();
