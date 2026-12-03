@@ -1,0 +1,16 @@
+{
+  "name": "slayer-tool-world",
+  "image": "ghcr.io/CHANGE_ME/slayer-tool-world:latest",
+  "disk": 40,
+  "ports": ["8000/http"],
+  "env": {
+    "SLAYER_MODE": "slayer",
+    "SLAYER_MODEL_DIR": "/models/slayer",
+    "HF_HOME": "/models/hf",
+    "SLAYER_REPO": "SlayerLab/Slayer1B-1.10-Instruct-30.11"
+  },
+  "startJupyter": false,
+  "startSsh": false,
+  "allowedCudaVersions": ["12.4", "12.8"],
+  "category": "NVIDIA"
+}

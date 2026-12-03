@@ -1,0 +1,7 @@
+# fetched model code + weights (python vendor/fetch.py --code|--weights)
+vendor/slayer/
+models/
+__pycache__/
+*.pyc
+.venv/
+.env

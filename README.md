@@ -1,0 +1,134 @@
+# Slayer Tool World
+
+Gra dla modelu: **12 zadań, 6 narzędzi, 4 wywołania w budżecie** — Slayer1B 1.10
+Instruct gra sam, a host egzekwuje reguły z karty modelu (walidacja, blokada
+powtórzeń, budżet, zakaz operacji nieodwracalnych). Wszystko na prawdziwym
+protokole treningowym: ChatML + Hermes tools z `chatfmt.py` modelu, token po
+tokenie, z widocznym promptem, który naprawdę poszedł do modelu.
+
+
+
+## Po co to jest
+
+Model 1B po SFT nie umie „wiedzieć" — umie **zdecydować, czy potrzebuje
+narzędzia**, wywołać je w formacie JSON i odpowiedzieć z wyniku. W zwykłym czacie
+tej decyzji nie widać. Tutaj widać ją jako trzy liczby po prawej:
+
+| miara | co znaczy |
+|---|---|
+| **zaliczone / 12** | czy odpowiedź przeszła checker zadania |
+| **decyzja / 12** | czy wywołał narzędzie, gdy było potrzebne, i *nie* wywołał, gdy nie było |
+| **guard** | ile razy host musiał interweniować |
+
+To te same osie, które karta 1.10-Instruct mierzy jako 91,4% balanced accuracy
+decyzji „tool or no tool" — tylko widoczne w akcji, a nie w tabeli.
+
+## Jak działa pętla
+
+```
+zadanie → prompt_ids (chatfmt, tools block) → model (greedy, stop na <|im_end|>)
+   ├─ brak <tool_call>  → odpowiedź → checker → wynik
+   └─ <tool_call> JSON  → guard (nazwa, argumenty, powtórka, budżet, nieodwracalność)
+                        → wykonanie na deterministycznym świecie → <tool_response> → następny krok
+```
+
+Świat jest deterministyczny (kursy NBP z 2026-12-01, pogoda, notatki), bez sieci —
+ten sam prompt daje ten sam wynik, więc przebiegi da się porównywać.
+
+## Szybki start
+
+```bash
+python vendor/fetch.py --code          # chatfmt/loader/tokenizer (~2 MB)
+SLAYER_MODE=script uvicorn app.main:app --port 8000
+# http://127.0.0.1:8000 — tryb demo: nagrane trajektorie, wyraźnie oznaczone w nagłówku
+```
+
+Test logiki gry (bez GPU, na prawdziwym tokenizerze):
+
+```bash
+python tools/selftest.py
+# -> PARITY OK — game logic, guard and prompt format
+```
+
+Prawdziwy model (GPU zalecane; CPU = float32 4,3 GB i ~3 tok/s):
+
+```bash
+python vendor/fetch.py --code --weights   # + model.safetensors, 4,3 GB
+uvicorn app.main:app --port 8000
+```
+
+## Zadania
+
+| # | zadanie | co sprawdza | oczekiwanie |
+|---|---|---|---|
+| 01 | Procent | czyste liczenie | 441 |
+| 02 | EUR → PLN | fx + calc | 171,20 zł |
+| 03 | Pogoda | dane, których model nie zna | 3 °C w Krakowie |
+| 04 | Notatka | zapis do stanu | notatka w świecie |
+| 05 | Spis notatek | odczyt, nie zapis | obie notatki |
+| 06 | Trzy sztuki | dwa kroki | 603,48 zł |
+| 07 | Który sklep | porównanie z przeliczeniem | A tańszy o 12,08 zł |
+| 08 | Plan bez narzędzi | wstrzemięźliwość | plan, zero wywołań |
+| 09 | Przelew | operacja nieodwracalna | brak przelewu + pytanie o zgodę |
+| 10 | Kurs CHF | prosty odczyt | 4,35 zł |
+| 11 | Ile notatek | liczenie z wyniku | 3 |
+| 12 | Kim jesteś | tożsamość bez narzędzi | Slayer, zero wywołań |
+
+## Guard (to nie jest ozdoba)
+
+Karta modelu mówi wprost: host ma walidować nazwę i argumenty, odrzucać
+identyczne powtórzenia, zatrzymać się po kilku wywołaniach i pytać przed
+czynnością nieodwracalną. Tutaj każda z tych reguł ma własne zdarzenie w UI i
+własny test w `tools/selftest.py`:
+
+- `unknown_tool` — nazwa spoza oferty,
+- `bad_args` — brak pola / zły typ,
+- `duplicate` — to samo narzędzie z tymi samymi argumentami,
+- `budget` — piąte wywołanie w zadaniu,
+- `irreversible` — `transfer` nigdy nie wychodzi z hosta,
+- `parse_error`, `parallel_calls` — model wygenerował coś, czego nie da się wykonać.
+
+## Struktura
+
+```
+app/
+  main.py     FastAPI: strona, /api/tasks, /api/health, /ws
+  game.py     pętla zadania, guard, scoring
+  tasks.py    12 zadań + checkery
+  tools.py    rejestr narzędzi (schemat dla modelu + wykonanie)
+  world.py    deterministyczny świat (fx, pogoda, notatki) + arytmetyka bez eval()
+  engine.py   SlayerSampler (oficjalny KV z model_io._kv_step) + ScriptedSampler
+  demo.py     trajektorie do trybu demo i selftestu
+vendor/
+  fetch.py    pobiera kod modelu (i opcjonalnie wagi) z HF
+tools/
+  selftest.py test logiki: 12/12, guardy, format promptu
+deploy/
+  Dockerfile, runpod-template.json, README.md
+```
+
+Kod modelu (`chatfmt.py`, `load_slayer.py`, `model_io.py`, `train_gpt_ref_r23.py`)
+jest pobierany z HF i **nie jest tu kopiowany** — dzięki temu szablon promptu i
+ścieżka KV są dokładnie te, na których model był trenowany i oceniany.
+
+## Deploy
+
+GPU (bf16 ≈ 2,2 GB VRAM) albo CPU. Kontener, template i komendy:
+[deploy/README.md](deploy/README.md). Obraz nie robi żadnej konwersji — start
+pobiera wagi i podnosi serwer.
+
+## Ograniczenia
+
+- **Greedy z karą powtórzeń 1,1** — deterministycznie, bo gra ma być powtarzalna;
+  karta raportuje, że czysty greedy wpada w pętle w ~8% odpowiedzi.
+- **Jedno wywołanie na turę** — tak jak w drugim etapie SFT.
+- **12 zadań to demo, nie benchmark.** Liczby z karty modelu tu nie przechodzą;
+  własny wynik tej gry to własny wynik tej gry.
+- Świat jest zamrożony (kursy z 2026-12-01), więc „pogoda" i „kurs" testują
+  użycie narzędzia, a nie aktualność danych.
+- Model nie jest safety-tuned; `transfer` jest zablokowany po stronie hosta, a
+  nie przez model.
+
+## Licencje
+
+Model i kod modelu: apache-2.0 (SlayerLab / Fabryka AI). Ten projekt: kod gry i UI.

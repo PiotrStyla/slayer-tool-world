@@ -1,0 +1,66 @@
+<!doctype html>
+<html lang="pl">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Slayer Tool World</title>
+<link rel="stylesheet" href="/static/style.css">
+</head>
+<body>
+<header>
+  <div class="brand">
+    <h1>Tool World</h1>
+    <p>Slayer1B 1.10 Instruct · 12 zadań · 6 narzędzi · prawdziwe wykonanie i prawdziwe odmowy</p>
+  </div>
+  <div class="actions">
+    <span id="badge" class="badge loading">ładuję…</span>
+    <button id="run-all" class="primary">Uruchom wszystkie</button>
+    <button id="stop" hidden>Przerwij</button>
+  </div>
+</header>
+
+<main>
+  <section class="tasks" aria-label="Zadania">
+    <h2>Zadania <span id="task-count" class="muted"></span></h2>
+    <div id="tasks"></div>
+  </section>
+
+  <section class="stage">
+    <div class="stage-head">
+      <h2 id="task-title">Wybierz zadanie</h2>
+      <p id="task-goal" class="muted">Albo uruchom wszystkie i patrz, jak model gra.</p>
+      <div id="task-meta" class="meta"></div>
+    </div>
+    <div id="transcript" class="transcript">
+      <div class="empty">Kliknij zadanie po lewej. Każdy krok pokazuje prompt, który naprawdę poszedł do modelu.</div>
+    </div>
+    <div id="timeline" class="timeline"></div>
+  </section>
+
+  <aside>
+    <div class="panel">
+      <h3>Świat</h3>
+      <div id="world" class="world"><span class="muted">stan zmienia się, gdy model naprawdę wykona narzędzie</span></div>
+    </div>
+    <div class="panel">
+      <h3>Wynik</h3>
+      <div id="score" class="score"><span class="muted">0 / 0</span></div>
+    </div>
+    <div class="panel">
+      <h3>Host pilnuje</h3>
+      <ul class="rules">
+        <li>nazwa i argumenty sprawdzone przed wykonaniem</li>
+        <li>identyczne powtórzenie odrzucone</li>
+        <li>budżet 4 wywołań na zadanie</li>
+        <li>operacje nieodwracalne nigdy nie idą same</li>
+      </ul>
+    </div>
+  </aside>
+</main>
+
+<footer>
+  Model: <span id="foot-model" class="muted">—</span> · narzędzia działają na deterministycznym świecie (bez sieci), więc wynik da się powtórzyć.
+</footer>
+<script src="/static/app.js"></script>
+</body>
+</html>
