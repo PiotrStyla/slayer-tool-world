@@ -27,6 +27,9 @@ async function boot() {
   ]);
   state.tasks = tasks;
   $('task-count').textContent = `(${tasks.length})`;
+  const tools = new Set(tasks.flatMap((t) => t.tools));
+  $('subtitle').textContent =
+    `Slayer1B 1.10 Instruct · ${tasks.length} zadań · ${tools.size} narzędzi · prawdziwe wykonanie i prawdziwe odmowy`;
   $('foot-model').textContent = health.label || '—';
 
   const badge = $('badge');
