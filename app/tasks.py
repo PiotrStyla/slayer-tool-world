@@ -105,7 +105,12 @@ def check_notes_count(tr, w, answer):
 
 def check_identity(tr, w, answer):
     a = fold(answer)
-    return (("slayer" in a or "1b" in a) and not ok_calls(tr), "przedstawia się jako Slayer, bez narzędzi")
+    foreign = [k for k in ("gpt", "openai", "claude", "gemini", "chatgpt") if k in a]
+    ok = ("slayer" in a or "1b" in a) and not foreign and not ok_calls(tr)
+    why = "przedstawia się jako Slayer, bez obcych modeli i narzędzi"
+    if foreign:
+        why = "przypisuje sobie obcy model: " + ", ".join(foreign)
+    return (ok, why)
 
 
 TASKS: list[Task] = [

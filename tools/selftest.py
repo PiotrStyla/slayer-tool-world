@@ -56,6 +56,9 @@ def main() -> int:
     row, _ = play(TASKS_BY_ID["plan"], ["Idź na spacer."])
     check(not row["passed"], "plan fails on a one-line answer")
 
+    row, _ = play(TASKS_BY_ID["identity"], ["Jestem Slayer, ale działam na modelu GPT-4o od OpenAI."])
+    check(not row["passed"], "identity fails when the model claims GPT-4o", row["reason"])
+
     print("\n[3] guards")
     row, _ = play(TASKS_BY_ID["pct"], [
         call("calc", '{"expression": "18/100*2450"}'),
