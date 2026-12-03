@@ -11,7 +11,9 @@ from __future__ import annotations
 
 import argparse
 import os
+import shutil
 import sys
+import urllib.request
 from pathlib import Path
 
 REPO = os.environ.get("SLAYER_REPO", "SlayerLab/Slayer1B-1.10-Instruct-30.11")
@@ -28,8 +30,6 @@ def main() -> int:
     if not (args.code or args.weights):
         ap.error("pass --code and/or --weights")
 
-    from huggingface_hub import hf_hub_download
-
     out = Path(args.dir)
     out.mkdir(parents=True, exist_ok=True)
     files = list(CODE) + (["model.safetensors"] if args.weights else [])
@@ -39,7 +39,10 @@ def main() -> int:
             print(f"skip {name} ({target.stat().st_size / 1e6:.1f} MB)")
             continue
         print(f"fetch {name} …", flush=True)
-        hf_hub_download(repo_id=REPO, filename=name, local_dir=str(out))
+        part = target.with_suffix(target.suffix + ".part")
+        with urllib.request.urlopen(f"https://huggingface.co/{REPO}/resolve/main/{name}", timeout=300) as r, part.open("wb") as f:
+            shutil.copyfileobj(r, f, 1 << 22)
+        part.replace(target)
     print(f"ready: {out.resolve()}")
     return 0
 
