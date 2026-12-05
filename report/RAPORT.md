@@ -2,6 +2,8 @@
 
 **Jedno zdanie:** praca o Frozen Tape Modules da się wpiąć w Slayer1B 1.10 Instruct i daje **28× krótszy czas zadania** (24,4 s vs 682 s) na tym samym CPU — ale nie uczy modelu liczyć, tylko wstrzykuje wynik policzony dokładnym kodem.
 
+> **Uwaga o dwóch przebiegach.** W `README` repo jest tabela z przebiegu **6/12** (3.12.2026, A40, bf16, 12 zadań) — to zapis demo na Runpodzie, które zostało **wyłączone**: nie ma do niego linku ani zrzutów ekranu. Ten raport opiera się wyłącznie na pomiarach z **4.12.2026** (CPU, fp32), m.in. na sześciu tape'owalnych zadaniach: **3/6 zaliczonych, 6/6 decyzji**. Surowe JSON-y w [`results/`](../results/), każdy pomiar odtwarzalny lokalnie.
+
 Wszystko poniżej jest zmierzone na prawdziwych wagach `SlayerLab/Slayer1B-1.10-Instruct-30.11`
 (4,00 GiB, sha256 `0fbb2ad0…` zgodny z `ckpt_sha256` w karcie modelu), na CPU, na zadaniach
 z repo [`slayer-tool-world`](https://github.com/PiotrStyla/slayer-tool-world).

@@ -69,6 +69,11 @@
   <li>host: CPU, 8 wątków, fp32, ~5,3 s na token dekodowania.</li>
 </ul>
 
+<div class="note"><strong>Uwaga o dwóch przebiegach.</strong> W <code>README</code> repo jest tabela z przebiegu
+6/12 (3.12.2026, A40, bf16, 12 zadań) — to zapis demo na Runpodzie, które zostało wyłączone: bez linku
+i bez zrzutów ekranu. Ten raport opiera się wyłącznie na pomiarach z 4.12.2026 (CPU, fp32), m.in. na
+sześciu tape'owalnych zadaniach: 3/6 zaliczonych, 6/6 decyzji. Surowe JSON-y leżą w <code>results/</code>.</div>
+
 <h2>1. Model bez taśmy: decyzje dobre, arytmetyka nie</h2>
 <table>
   <tr><th>zadanie</th><th>wynik</th><th class="n">tokeny</th><th class="n">czas</th><th>przyczyna</th></tr>
