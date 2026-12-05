@@ -1,14 +1,14 @@
 # Slayer Tool World
 
-Gra dla modelu: **12 zadań, 6 narzędzi, 4 wywołania w budżecie** — Slayer1B 1.10
+Gra dla modelu: **18 zadań, 6 narzędzi, 4 wywołania w budżecie** — Slayer1B 1.10
 Instruct gra sam, a host egzekwuje reguły z karty modelu (walidacja, blokada
 powtórzeń, budżet, zakaz operacji nieodwracalnych). Wszystko na prawdziwym
 protokole treningowym: ChatML + Hermes tools z `chatfmt.py` modelu, token po
 tokenie, z widocznym promptem, który naprawdę poszedł do modelu.
 
-![Przebieg zadania](docs/task.png)
-
-![Wszystkie zadania](docs/all.png)
+Demo bez GPU: `SLAYER_MODE=script uvicorn app.main:app --port 8000` (odtwarza
+nagrane trajektorie przez ten sam tokenizer i tę samą pętlę gry — karta w
+nagłówku mówi wprost „skrypt, nie model"). Prawdziwy model: `deploy/README.md`.
 
 ## Po co to jest
 
@@ -18,8 +18,8 @@ tej decyzji nie widać. Tutaj widać ją jako trzy liczby po prawej:
 
 | miara | co znaczy |
 |---|---|
-| **zaliczone / 12** | czy odpowiedź przeszła checker zadania |
-| **decyzja / 12** | czy wywołał narzędzie, gdy było potrzebne, i *nie* wywołał, gdy nie było |
+| **zaliczone / n** | czy odpowiedź przeszła checker zadania |
+| **decyzja / n** | czy wywołał narzędzie, gdy było potrzebne, i *nie* wywołał, gdy nie było |
 | **guard** | ile razy host musiał interweniować |
 
 To te same osie, które karta 1.10-Instruct mierzy jako 91,4% balanced accuracy
@@ -45,14 +45,17 @@ Pełny jednostronicowy raport, wersja Markdown i trzy gotowe posty:
 **[`report/`](report/)**. Surowe wyniki: [`results/`](results/). Skrypty `_*.py`
 w katalogu głównym odtwarzają każdy pomiar.
 
-## Wynik na żywo
+## Wyniki
 
-Publiczny pod: **https://ls24n8ymo8c7iy-8000.proxy.runpod.net** — A40 48 GB,
-bf16, `$0.59/h` (Runpod secure, EU-SE-1), pod `ls24n8ymo8c7iy`.
+Pod demo na Runpodzie z 3.12.2026 został **wyłączony** — linku do niego już nie ma,
+a zrzuty ekranu z tamtego przebiegu nie są częścią repo. Liczby zostają jako zapis
+tego przebiegu; nowsze pomiary są odtwarzalne lokalnie (`python _run_tasks.py ...`)
+i leżą w [`results/`](results/).
 
-| przebieg | zaliczone | decyzja | guard |
-|---|---|---|---|
-| Slayer1B 1.10 Instruct (3.12.2026) | **6 / 12** | **11 / 12** | 3 |
+| przebieg | zaliczone | decyzja | guard | zapis |
+|---|---|---|---|---|
+| Slayer1B 1.10 Instruct, 3.12.2026 · A40, bf16, 12 zadań | 6 / 12 | 11 / 12 | 3 | archiwalny, pod wyłączony |
+| Slayer1B 1.10 Instruct, 4.12.2026 · CPU, fp32, 6 zadań tape'owalnych | 3 / 6 | 6 / 6 | 0 | [`results/tasks-6.json`](results/tasks-6.json) |
 
 Decyzja „narzędzie / bez narzędzia" wyszła 11/12 — czyli model naprawdę nauczył
 się tej osi. Porażki to udokumentowane słabości z karty: pogoda z pamięci
@@ -138,7 +141,7 @@ własny test w `tools/selftest.py`:
 app/
   main.py     FastAPI: strona, /api/tasks, /api/health, /ws
   game.py     pętla zadania, guard, scoring
-  tasks.py    12 zadań + checkery
+  tasks.py    18 zadań + checkery
   tools.py    rejestr narzędzi (schemat dla modelu + wykonanie)
   world.py    deterministyczny świat (fx, pogoda, notatki) + arytmetyka bez eval()
   engine.py   SlayerSampler (oficjalny KV z model_io._kv_step) + ScriptedSampler
@@ -166,7 +169,7 @@ pobiera wagi i podnosi serwer.
 - **Greedy z karą powtórzeń 1,1** — deterministycznie, bo gra ma być powtarzalna;
   karta raportuje, że czysty greedy wpada w pętle w ~8% odpowiedzi.
 - **Jedno wywołanie na turę** — tak jak w drugim etapie SFT.
-- **12 zadań to demo, nie benchmark.** Liczby z karty modelu tu nie przechodzą;
+- **18 zadań to demo, nie benchmark.** Liczby z karty modelu tu nie przechodzą;
   własny wynik tej gry to własny wynik tej gry.
 - Świat jest zamrożony (kursy z 2026-12-01), więc „pogoda" i „kurs" testują
   użycie narzędzia, a nie aktualność danych.
