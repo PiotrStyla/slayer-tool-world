@@ -25,6 +25,26 @@ tej decyzji nie widać. Tutaj widać ją jako trzy liczby po prawej:
 To te same osie, które karta 1.10-Instruct mierzy jako 91,4% balanced accuracy
 decyzji „tool or no tool" — tylko widoczne w akcji, a nie w tabeli.
 
+## Raport: taśma w forward passie zamiast wywołania
+
+Ten zestaw zadań posłużył też jako poligon dla [arXiv 2611.00783](https://arxiv.org/abs/2611.00783)
+(*A Tool in the Forward Pass*): zamiast generować `<tool_call>`, model dostaje
+wynik obliczenia wstrzyknięty w warstwy ukryte. Zmierzone na `Slayer1B 1.10
+Instruct`, prawdziwe wagi, CPU:
+
+| element | wynik |
+|---|---|
+| writer (hidden states → operandy) | 96–100% (3 szablony, kontrola 0%) |
+| reduktor exact-code na taśmie | 7/7 tape'owalnych zadań |
+| reader, odpowiedź jednosymbolowa | 0,0% → 97,5% |
+| bramka „taśma czy odpowiedź wprost" | 98,3% (6-fold CV) |
+| reader, odpowiedzi wielocyfrowe | 2/40 przy wartości, **40/40 przy cyfrach** |
+| całe zadanie `pct` | **24,4 s vs 682 s** przez `calc` (3 vs 48 tokenów) |
+
+Pełny jednostronicowy raport, wersja Markdown i trzy gotowe posty:
+**[`report/`](report/)**. Surowe wyniki: [`results/`](results/). Skrypty `_*.py`
+w katalogu głównym odtwarzają każdy pomiar.
+
 ## Wynik na żywo
 
 Publiczny pod: **https://ls24n8ymo8c7iy-8000.proxy.runpod.net** — A40 48 GB,
