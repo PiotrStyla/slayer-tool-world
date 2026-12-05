@@ -6,3 +6,10 @@ __pycache__/
 .venv/
 .env
 .space/
+
+# local analysis scratch (sandbox temp-dir workaround, caches, downloaded wheels)
+_boot/
+.tmp/
+.cache/
+vendor/py/
+vendor/probe.txt

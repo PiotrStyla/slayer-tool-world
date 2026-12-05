@@ -1,0 +1,1811 @@
+{
+ "family": "mod",
+ "n": 150,
+ "holdout": 50,
+ "tape_exact": 1.0,
+ "control_tape_exact": 0.0,
+ "baseline_n": 0,
+ "baseline_exact": null,
+ "items": [
+  {
+   "goal": "Jaka jest reszta z dzielenia 5405 przez 5? Podaj samą liczbę.",
+   "tape": [
+    "5405",
+    "5"
+   ],
+   "answer": 0,
+   "tape_text": [
+    "5405",
+    "5"
+   ]
+  },
+  {
+   "goal": "Jaka jest reszta z dzielenia 6568 przez 13? Podaj samą liczbę.",
+   "tape": [
+    "6568",
+    "13"
+   ],
+   "answer": 3,
+   "tape_text": [
+    "6568",
+    "13"
+   ]
+  },
+  {
+   "goal": "Jaka jest reszta z dzielenia 891 przez 4? Podaj samą liczbę.",
+   "tape": [
+    "891",
+    "4"
+   ],
+   "answer": 3,
+   "tape_text": [
+    "891",
+    "4"
+   ]
+  },
+  {
+   "goal": "Jaka jest reszta z dzielenia 8879 przez 4? Podaj samą liczbę.",
+   "tape": [
+    "8879",
+    "4"
+   ],
+   "answer": 3,
+   "tape_text": [
+    "8879",
+    "4"
+   ]
+  },
+  {
+   "goal": "Jaka jest reszta z dzielenia 6091 przez 12? Podaj samą liczbę.",
+   "tape": [
+    "6091",
+    "12"
+   ],
+   "answer": 7,
+   "tape_text": [
+    "6091",
+    "12"
+   ]
+  },
+  {
+   "goal": "Jaka jest reszta z dzielenia 1050 przez 17? Podaj samą liczbę.",
+   "tape": [
+    "1050",
+    "17"
+   ],
+   "answer": 13,
+   "tape_text": [
+    "1050",
+    "17"
+   ]
+  },
+  {
+   "goal": "Jaka jest reszta z dzielenia 8413 przez 6? Podaj samą liczbę.",
+   "tape": [
+    "8413",
+    "6"
+   ],
+   "answer": 1,
+   "tape_text": [
+    "8413",
+    "6"
+   ]
+  },
+  {
+   "goal": "Jaka jest reszta z dzielenia 714 przez 4? Podaj samą liczbę.",
+   "tape": [
+    "714",
+    "4"
+   ],
+   "answer": 2,
+   "tape_text": [
+    "714",
+    "4"
+   ]
+  },
+  {
+   "goal": "Jaka jest reszta z dzielenia 7204 przez 9? Podaj samą liczbę.",
+   "tape": [
+    "7204",
+    "9"
+   ],
+   "answer": 4,
+   "tape_text": [
+    "7204",
+    "9"
+   ]
+  },
+  {
+   "goal": "Jaka jest reszta z dzielenia 1244 przez 6? Podaj samą liczbę.",
+   "tape": [
+    "1244",
+    "6"
+   ],
+   "answer": 2,
+   "tape_text": [
+    "1244",
+    "6"
+   ]
+  },
+  {
+   "goal": "Jaka jest reszta z dzielenia 1586 przez 11? Podaj samą liczbę.",
+   "tape": [
+    "1586",
+    "11"
+   ],
+   "answer": 2,
+   "tape_text": [
+    "1586",
+    "11"
+   ]
+  },
+  {
+   "goal": "Jaka jest reszta z dzielenia 7055 przez 3? Podaj samą liczbę.",
+   "tape": [
+    "7055",
+    "3"
+   ],
+   "answer": 2,
+   "tape_text": [
+    "7055",
+    "3"
+   ]
+  },
+  {
+   "goal": "Jaka jest reszta z dzielenia 9364 przez 4? Podaj samą liczbę.",
+   "tape": [
+    "9364",
+    "4"
+   ],
+   "answer": 0,
+   "tape_text": [
+    "9364",
+    "4"
+   ]
+  },
+  {
+   "goal": "Jaka jest reszta z dzielenia 3757 przez 13? Podaj samą liczbę.",
+   "tape": [
+    "3757",
+    "13"
+   ],
+   "answer": 0,
+   "tape_text": [
+    "3757",
+    "13"
+   ]
+  },
+  {
+   "goal": "Jaka jest reszta z dzielenia 9651 przez 3? Podaj samą liczbę.",
+   "tape": [
+    "9651",
+    "3"
+   ],
+   "answer": 0,
+   "tape_text": [
+    "9651",
+    "3"
+   ]
+  },
+  {
+   "goal": "Jaka jest reszta z dzielenia 9555 przez 12? Podaj samą liczbę.",
+   "tape": [
+    "9555",
+    "12"
+   ],
+   "answer": 3,
+   "tape_text": [
+    "9555",
+    "12"
+   ]
+  },
+  {
+   "goal": "Jaka jest reszta z dzielenia 6599 przez 3? Podaj samą liczbę.",
+   "tape": [
+    "6599",
+    "3"
+   ],
+   "answer": 2,
+   "tape_text": [
+    "6599",
+    "3"
+   ]
+  },
+  {
+   "goal": "Jaka jest reszta z dzielenia 3722 przez 3? Podaj samą liczbę.",
+   "tape": [
+    "3722",
+    "3"
+   ],
+   "answer": 2,
+   "tape_text": [
+    "3722",
+    "3"
+   ]
+  },
+  {
+   "goal": "Jaka jest reszta z dzielenia 9220 przez 16? Podaj samą liczbę.",
+   "tape": [
+    "9220",
+    "16"
+   ],
+   "answer": 4,
+   "tape_text": [
+    "9220",
+    "16"
+   ]
+  },
+  {
+   "goal": "Jaka jest reszta z dzielenia 2281 przez 7? Podaj samą liczbę.",
+   "tape": [
+    "2281",
+    "7"
+   ],
+   "answer": 6,
+   "tape_text": [
+    "2281",
+    "7"
+   ]
+  },
+  {
+   "goal": "Jaka jest reszta z dzielenia 6967 przez 5? Podaj samą liczbę.",
+   "tape": [
+    "6967",
+    "5"
+   ],
+   "answer": 2,
+   "tape_text": [
+    "6967",
+    "5"
+   ]
+  },
+  {
+   "goal": "Jaka jest reszta z dzielenia 8958 przez 4? Podaj samą liczbę.",
+   "tape": [
+    "8958",
+    "4"
+   ],
+   "answer": 2,
+   "tape_text": [
+    "8958",
+    "4"
+   ]
+  },
+  {
+   "goal": "Jaka jest reszta z dzielenia 9453 przez 7? Podaj samą liczbę.",
+   "tape": [
+    "9453",
+    "7"
+   ],
+   "answer": 3,
+   "tape_text": [
+    "9453",
+    "7"
+   ]
+  },
+  {
+   "goal": "Jaka jest reszta z dzielenia 9279 przez 16? Podaj samą liczbę.",
+   "tape": [
+    "9279",
+    "16"
+   ],
+   "answer": 15,
+   "tape_text": [
+    "9279",
+    "16"
+   ]
+  },
+  {
+   "goal": "Jaka jest reszta z dzielenia 3061 przez 4? Podaj samą liczbę.",
+   "tape": [
+    "3061",
+    "4"
+   ],
+   "answer": 1,
+   "tape_text": [
+    "3061",
+    "4"
+   ]
+  },
+  {
+   "goal": "Jaka jest reszta z dzielenia 9628 przez 12? Podaj samą liczbę.",
+   "tape": [
+    "9628",
+    "12"
+   ],
+   "answer": 4,
+   "tape_text": [
+    "9628",
+    "12"
+   ]
+  },
+  {
+   "goal": "Jaka jest reszta z dzielenia 3178 przez 8? Podaj samą liczbę.",
+   "tape": [
+    "3178",
+    "8"
+   ],
+   "answer": 2,
+   "tape_text": [
+    "3178",
+    "8"
+   ]
+  },
+  {
+   "goal": "Jaka jest reszta z dzielenia 1696 przez 11? Podaj samą liczbę.",
+   "tape": [
+    "1696",
+    "11"
+   ],
+   "answer": 2,
+   "tape_text": [
+    "1696",
+    "11"
+   ]
+  },
+  {
+   "goal": "Jaka jest reszta z dzielenia 1128 przez 12? Podaj samą liczbę.",
+   "tape": [
+    "1128",
+    "12"
+   ],
+   "answer": 0,
+   "tape_text": [
+    "1128",
+    "12"
+   ]
+  },
+  {
+   "goal": "Jaka jest reszta z dzielenia 1076 przez 12? Podaj samą liczbę.",
+   "tape": [
+    "1076",
+    "12"
+   ],
+   "answer": 8,
+   "tape_text": [
+    "1076",
+    "12"
+   ]
+  },
+  {
+   "goal": "Jaka jest reszta z dzielenia 3474 przez 10? Podaj samą liczbę.",
+   "tape": [
+    "3474",
+    "10"
+   ],
+   "answer": 4,
+   "tape_text": [
+    "3474",
+    "10"
+   ]
+  },
+  {
+   "goal": "Jaka jest reszta z dzielenia 8811 przez 9? Podaj samą liczbę.",
+   "tape": [
+    "8811",
+    "9"
+   ],
+   "answer": 0,
+   "tape_text": [
+    "8811",
+    "9"
+   ]
+  },
+  {
+   "goal": "Jaka jest reszta z dzielenia 5246 przez 10? Podaj samą liczbę.",
+   "tape": [
+    "5246",
+    "10"
+   ],
+   "answer": 6,
+   "tape_text": [
+    "5246",
+    "10"
+   ]
+  },
+  {
+   "goal": "Jaka jest reszta z dzielenia 9693 przez 17? Podaj samą liczbę.",
+   "tape": [
+    "9693",
+    "17"
+   ],
+   "answer": 3,
+   "tape_text": [
+    "9693",
+    "17"
+   ]
+  },
+  {
+   "goal": "Jaka jest reszta z dzielenia 7524 przez 8? Podaj samą liczbę.",
+   "tape": [
+    "7524",
+    "8"
+   ],
+   "answer": 4,
+   "tape_text": [
+    "7524",
+    "8"
+   ]
+  },
+  {
+   "goal": "Jaka jest reszta z dzielenia 5011 przez 6? Podaj samą liczbę.",
+   "tape": [
+    "5011",
+    "6"
+   ],
+   "answer": 1,
+   "tape_text": [
+    "5011",
+    "6"
+   ]
+  },
+  {
+   "goal": "Jaka jest reszta z dzielenia 3045 przez 14? Podaj samą liczbę.",
+   "tape": [
+    "3045",
+    "14"
+   ],
+   "answer": 7,
+   "tape_text": [
+    "3045",
+    "14"
+   ]
+  },
+  {
+   "goal": "Jaka jest reszta z dzielenia 4099 przez 4? Podaj samą liczbę.",
+   "tape": [
+    "4099",
+    "4"
+   ],
+   "answer": 3,
+   "tape_text": [
+    "4099",
+    "4"
+   ]
+  },
+  {
+   "goal": "Jaka jest reszta z dzielenia 9511 przez 7? Podaj samą liczbę.",
+   "tape": [
+    "9511",
+    "7"
+   ],
+   "answer": 5,
+   "tape_text": [
+    "9511",
+    "7"
+   ]
+  },
+  {
+   "goal": "Jaka jest reszta z dzielenia 8704 przez 10? Podaj samą liczbę.",
+   "tape": [
+    "8704",
+    "10"
+   ],
+   "answer": 4,
+   "tape_text": [
+    "8704",
+    "10"
+   ]
+  },
+  {
+   "goal": "Jaka jest reszta z dzielenia 5727 przez 14? Podaj samą liczbę.",
+   "tape": [
+    "5727",
+    "14"
+   ],
+   "answer": 1,
+   "tape_text": [
+    "5727",
+    "14"
+   ]
+  },
+  {
+   "goal": "Jaka jest reszta z dzielenia 7453 przez 7? Podaj samą liczbę.",
+   "tape": [
+    "7453",
+    "7"
+   ],
+   "answer": 5,
+   "tape_text": [
+    "7453",
+    "7"
+   ]
+  },
+  {
+   "goal": "Jaka jest reszta z dzielenia 1299 przez 4? Podaj samą liczbę.",
+   "tape": [
+    "1299",
+    "4"
+   ],
+   "answer": 3,
+   "tape_text": [
+    "1299",
+    "4"
+   ]
+  },
+  {
+   "goal": "Jaka jest reszta z dzielenia 8487 przez 9? Podaj samą liczbę.",
+   "tape": [
+    "8487",
+    "9"
+   ],
+   "answer": 0,
+   "tape_text": [
+    "8487",
+    "9"
+   ]
+  },
+  {
+   "goal": "Jaka jest reszta z dzielenia 2802 przez 15? Podaj samą liczbę.",
+   "tape": [
+    "2802",
+    "15"
+   ],
+   "answer": 12,
+   "tape_text": [
+    "2802",
+    "15"
+   ]
+  },
+  {
+   "goal": "Jaka jest reszta z dzielenia 5704 przez 5? Podaj samą liczbę.",
+   "tape": [
+    "5704",
+    "5"
+   ],
+   "answer": 4,
+   "tape_text": [
+    "5704",
+    "5"
+   ]
+  },
+  {
+   "goal": "Jaka jest reszta z dzielenia 8111 przez 9? Podaj samą liczbę.",
+   "tape": [
+    "8111",
+    "9"
+   ],
+   "answer": 2,
+   "tape_text": [
+    "8111",
+    "9"
+   ]
+  },
+  {
+   "goal": "Jaka jest reszta z dzielenia 742 przez 13? Podaj samą liczbę.",
+   "tape": [
+    "742",
+    "13"
+   ],
+   "answer": 1,
+   "tape_text": [
+    "742",
+    "13"
+   ]
+  },
+  {
+   "goal": "Jaka jest reszta z dzielenia 1371 przez 15? Podaj samą liczbę.",
+   "tape": [
+    "1371",
+    "15"
+   ],
+   "answer": 6,
+   "tape_text": [
+    "1371",
+    "15"
+   ]
+  },
+  {
+   "goal": "Jaka jest reszta z dzielenia 9243 przez 12? Podaj samą liczbę.",
+   "tape": [
+    "9243",
+    "12"
+   ],
+   "answer": 3,
+   "tape_text": [
+    "9243",
+    "12"
+   ]
+  },
+  {
+   "goal": "Jaka jest reszta z dzielenia 5240 przez 8? Podaj samą liczbę.",
+   "tape": [
+    "5240",
+    "8"
+   ],
+   "answer": 0,
+   "tape_text": [
+    "5240",
+    "8"
+   ]
+  },
+  {
+   "goal": "Jaka jest reszta z dzielenia 5837 przez 12? Podaj samą liczbę.",
+   "tape": [
+    "5837",
+    "12"
+   ],
+   "answer": 5,
+   "tape_text": [
+    "5837",
+    "12"
+   ]
+  },
+  {
+   "goal": "Jaka jest reszta z dzielenia 8237 przez 12? Podaj samą liczbę.",
+   "tape": [
+    "8237",
+    "12"
+   ],
+   "answer": 5,
+   "tape_text": [
+    "8237",
+    "12"
+   ]
+  },
+  {
+   "goal": "Jaka jest reszta z dzielenia 7574 przez 4? Podaj samą liczbę.",
+   "tape": [
+    "7574",
+    "4"
+   ],
+   "answer": 2,
+   "tape_text": [
+    "7574",
+    "4"
+   ]
+  },
+  {
+   "goal": "Jaka jest reszta z dzielenia 1633 przez 7? Podaj samą liczbę.",
+   "tape": [
+    "1633",
+    "7"
+   ],
+   "answer": 2,
+   "tape_text": [
+    "1633",
+    "7"
+   ]
+  },
+  {
+   "goal": "Jaka jest reszta z dzielenia 7867 przez 14? Podaj samą liczbę.",
+   "tape": [
+    "7867",
+    "14"
+   ],
+   "answer": 13,
+   "tape_text": [
+    "7867",
+    "14"
+   ]
+  },
+  {
+   "goal": "Jaka jest reszta z dzielenia 1164 przez 3? Podaj samą liczbę.",
+   "tape": [
+    "1164",
+    "3"
+   ],
+   "answer": 0,
+   "tape_text": [
+    "1164",
+    "3"
+   ]
+  },
+  {
+   "goal": "Jaka jest reszta z dzielenia 5172 przez 13? Podaj samą liczbę.",
+   "tape": [
+    "5172",
+    "13"
+   ],
+   "answer": 11,
+   "tape_text": [
+    "5172",
+    "13"
+   ]
+  },
+  {
+   "goal": "Jaka jest reszta z dzielenia 9569 przez 13? Podaj samą liczbę.",
+   "tape": [
+    "9569",
+    "13"
+   ],
+   "answer": 1,
+   "tape_text": [
+    "9569",
+    "13"
+   ]
+  },
+  {
+   "goal": "Jaka jest reszta z dzielenia 7401 przez 7? Podaj samą liczbę.",
+   "tape": [
+    "7401",
+    "7"
+   ],
+   "answer": 2,
+   "tape_text": [
+    "7401",
+    "7"
+   ]
+  },
+  {
+   "goal": "Jaka jest reszta z dzielenia 6420 przez 17? Podaj samą liczbę.",
+   "tape": [
+    "6420",
+    "17"
+   ],
+   "answer": 11,
+   "tape_text": [
+    "6420",
+    "17"
+   ]
+  },
+  {
+   "goal": "Jaka jest reszta z dzielenia 5785 przez 3? Podaj samą liczbę.",
+   "tape": [
+    "5785",
+    "3"
+   ],
+   "answer": 1,
+   "tape_text": [
+    "5785",
+    "3"
+   ]
+  },
+  {
+   "goal": "Jaka jest reszta z dzielenia 7664 przez 8? Podaj samą liczbę.",
+   "tape": [
+    "7664",
+    "8"
+   ],
+   "answer": 0,
+   "tape_text": [
+    "7664",
+    "8"
+   ]
+  },
+  {
+   "goal": "Jaka jest reszta z dzielenia 2853 przez 12? Podaj samą liczbę.",
+   "tape": [
+    "2853",
+    "12"
+   ],
+   "answer": 9,
+   "tape_text": [
+    "2853",
+    "12"
+   ]
+  },
+  {
+   "goal": "Jaka jest reszta z dzielenia 2018 przez 10? Podaj samą liczbę.",
+   "tape": [
+    "2018",
+    "10"
+   ],
+   "answer": 8,
+   "tape_text": [
+    "2018",
+    "10"
+   ]
+  },
+  {
+   "goal": "Jaka jest reszta z dzielenia 1065 przez 6? Podaj samą liczbę.",
+   "tape": [
+    "1065",
+    "6"
+   ],
+   "answer": 3,
+   "tape_text": [
+    "1065",
+    "6"
+   ]
+  },
+  {
+   "goal": "Jaka jest reszta z dzielenia 4809 przez 5? Podaj samą liczbę.",
+   "tape": [
+    "4809",
+    "5"
+   ],
+   "answer": 4,
+   "tape_text": [
+    "4809",
+    "5"
+   ]
+  },
+  {
+   "goal": "Jaka jest reszta z dzielenia 4156 przez 9? Podaj samą liczbę.",
+   "tape": [
+    "4156",
+    "9"
+   ],
+   "answer": 7,
+   "tape_text": [
+    "4156",
+    "9"
+   ]
+  },
+  {
+   "goal": "Jaka jest reszta z dzielenia 6505 przez 17? Podaj samą liczbę.",
+   "tape": [
+    "6505",
+    "17"
+   ],
+   "answer": 11,
+   "tape_text": [
+    "6505",
+    "17"
+   ]
+  },
+  {
+   "goal": "Jaka jest reszta z dzielenia 8234 przez 4? Podaj samą liczbę.",
+   "tape": [
+    "8234",
+    "4"
+   ],
+   "answer": 2,
+   "tape_text": [
+    "8234",
+    "4"
+   ]
+  },
+  {
+   "goal": "Jaka jest reszta z dzielenia 2825 przez 10? Podaj samą liczbę.",
+   "tape": [
+    "2825",
+    "10"
+   ],
+   "answer": 5,
+   "tape_text": [
+    "2825",
+    "10"
+   ]
+  },
+  {
+   "goal": "Jaka jest reszta z dzielenia 6680 przez 11? Podaj samą liczbę.",
+   "tape": [
+    "6680",
+    "11"
+   ],
+   "answer": 3,
+   "tape_text": [
+    "6680",
+    "11"
+   ]
+  },
+  {
+   "goal": "Jaka jest reszta z dzielenia 4652 przez 17? Podaj samą liczbę.",
+   "tape": [
+    "4652",
+    "17"
+   ],
+   "answer": 11,
+   "tape_text": [
+    "4652",
+    "17"
+   ]
+  },
+  {
+   "goal": "Jaka jest reszta z dzielenia 2343 przez 16? Podaj samą liczbę.",
+   "tape": [
+    "2343",
+    "16"
+   ],
+   "answer": 7,
+   "tape_text": [
+    "2343",
+    "16"
+   ]
+  },
+  {
+   "goal": "Jaka jest reszta z dzielenia 7153 przez 16? Podaj samą liczbę.",
+   "tape": [
+    "7153",
+    "16"
+   ],
+   "answer": 1,
+   "tape_text": [
+    "7153",
+    "16"
+   ]
+  },
+  {
+   "goal": "Jaka jest reszta z dzielenia 9114 przez 7? Podaj samą liczbę.",
+   "tape": [
+    "9114",
+    "7"
+   ],
+   "answer": 0,
+   "tape_text": [
+    "9114",
+    "7"
+   ]
+  },
+  {
+   "goal": "Jaka jest reszta z dzielenia 6904 przez 8? Podaj samą liczbę.",
+   "tape": [
+    "6904",
+    "8"
+   ],
+   "answer": 0,
+   "tape_text": [
+    "6904",
+    "8"
+   ]
+  },
+  {
+   "goal": "Jaka jest reszta z dzielenia 6333 przez 6? Podaj samą liczbę.",
+   "tape": [
+    "6333",
+    "6"
+   ],
+   "answer": 3,
+   "tape_text": [
+    "6333",
+    "6"
+   ]
+  },
+  {
+   "goal": "Jaka jest reszta z dzielenia 2572 przez 4? Podaj samą liczbę.",
+   "tape": [
+    "2572",
+    "4"
+   ],
+   "answer": 0,
+   "tape_text": [
+    "2572",
+    "4"
+   ]
+  },
+  {
+   "goal": "Jaka jest reszta z dzielenia 2987 przez 5? Podaj samą liczbę.",
+   "tape": [
+    "2987",
+    "5"
+   ],
+   "answer": 2,
+   "tape_text": [
+    "2987",
+    "5"
+   ]
+  },
+  {
+   "goal": "Jaka jest reszta z dzielenia 3900 przez 13? Podaj samą liczbę.",
+   "tape": [
+    "3900",
+    "13"
+   ],
+   "answer": 0,
+   "tape_text": [
+    "3900",
+    "13"
+   ]
+  },
+  {
+   "goal": "Jaka jest reszta z dzielenia 3922 przez 3? Podaj samą liczbę.",
+   "tape": [
+    "3922",
+    "3"
+   ],
+   "answer": 1,
+   "tape_text": [
+    "3922",
+    "3"
+   ]
+  },
+  {
+   "goal": "Jaka jest reszta z dzielenia 8045 przez 16? Podaj samą liczbę.",
+   "tape": [
+    "8045",
+    "16"
+   ],
+   "answer": 13,
+   "tape_text": [
+    "8045",
+    "16"
+   ]
+  },
+  {
+   "goal": "Jaka jest reszta z dzielenia 9752 przez 5? Podaj samą liczbę.",
+   "tape": [
+    "9752",
+    "5"
+   ],
+   "answer": 2,
+   "tape_text": [
+    "9752",
+    "5"
+   ]
+  },
+  {
+   "goal": "Jaka jest reszta z dzielenia 4404 przez 7? Podaj samą liczbę.",
+   "tape": [
+    "4404",
+    "7"
+   ],
+   "answer": 1,
+   "tape_text": [
+    "4404",
+    "7"
+   ]
+  },
+  {
+   "goal": "Jaka jest reszta z dzielenia 167 przez 5? Podaj samą liczbę.",
+   "tape": [
+    "167",
+    "5"
+   ],
+   "answer": 2,
+   "tape_text": [
+    "167",
+    "5"
+   ]
+  },
+  {
+   "goal": "Jaka jest reszta z dzielenia 6964 przez 11? Podaj samą liczbę.",
+   "tape": [
+    "6964",
+    "11"
+   ],
+   "answer": 1,
+   "tape_text": [
+    "6964",
+    "11"
+   ]
+  },
+  {
+   "goal": "Jaka jest reszta z dzielenia 6149 przez 12? Podaj samą liczbę.",
+   "tape": [
+    "6149",
+    "12"
+   ],
+   "answer": 5,
+   "tape_text": [
+    "6149",
+    "12"
+   ]
+  },
+  {
+   "goal": "Jaka jest reszta z dzielenia 9378 przez 8? Podaj samą liczbę.",
+   "tape": [
+    "9378",
+    "8"
+   ],
+   "answer": 2,
+   "tape_text": [
+    "9378",
+    "8"
+   ]
+  },
+  {
+   "goal": "Jaka jest reszta z dzielenia 2156 przez 14? Podaj samą liczbę.",
+   "tape": [
+    "2156",
+    "14"
+   ],
+   "answer": 0,
+   "tape_text": [
+    "2156",
+    "14"
+   ]
+  },
+  {
+   "goal": "Jaka jest reszta z dzielenia 8545 przez 12? Podaj samą liczbę.",
+   "tape": [
+    "8545",
+    "12"
+   ],
+   "answer": 1,
+   "tape_text": [
+    "8545",
+    "12"
+   ]
+  },
+  {
+   "goal": "Jaka jest reszta z dzielenia 984 przez 10? Podaj samą liczbę.",
+   "tape": [
+    "984",
+    "10"
+   ],
+   "answer": 4,
+   "tape_text": [
+    "984",
+    "10"
+   ]
+  },
+  {
+   "goal": "Jaka jest reszta z dzielenia 9263 przez 9? Podaj samą liczbę.",
+   "tape": [
+    "9263",
+    "9"
+   ],
+   "answer": 2,
+   "tape_text": [
+    "9263",
+    "9"
+   ]
+  },
+  {
+   "goal": "Jaka jest reszta z dzielenia 6621 przez 9? Podaj samą liczbę.",
+   "tape": [
+    "6621",
+    "9"
+   ],
+   "answer": 6,
+   "tape_text": [
+    "6621",
+    "9"
+   ]
+  },
+  {
+   "goal": "Jaka jest reszta z dzielenia 6557 przez 4? Podaj samą liczbę.",
+   "tape": [
+    "6557",
+    "4"
+   ],
+   "answer": 1,
+   "tape_text": [
+    "6557",
+    "4"
+   ]
+  },
+  {
+   "goal": "Jaka jest reszta z dzielenia 7989 przez 13? Podaj samą liczbę.",
+   "tape": [
+    "7989",
+    "13"
+   ],
+   "answer": 7,
+   "tape_text": [
+    "7989",
+    "13"
+   ]
+  },
+  {
+   "goal": "Jaka jest reszta z dzielenia 6660 przez 3? Podaj samą liczbę.",
+   "tape": [
+    "6660",
+    "3"
+   ],
+   "answer": 0,
+   "tape_text": [
+    "6660",
+    "3"
+   ]
+  },
+  {
+   "goal": "Jaka jest reszta z dzielenia 3222 przez 4? Podaj samą liczbę.",
+   "tape": [
+    "3222",
+    "4"
+   ],
+   "answer": 2,
+   "tape_text": [
+    "3222",
+    "4"
+   ]
+  },
+  {
+   "goal": "Jaka jest reszta z dzielenia 3520 przez 10? Podaj samą liczbę.",
+   "tape": [
+    "3520",
+    "10"
+   ],
+   "answer": 0,
+   "tape_text": [
+    "3520",
+    "10"
+   ]
+  },
+  {
+   "goal": "Jaka jest reszta z dzielenia 2759 przez 4? Podaj samą liczbę.",
+   "tape": [
+    "2759",
+    "4"
+   ],
+   "answer": 3,
+   "tape_text": [
+    "2759",
+    "4"
+   ]
+  },
+  {
+   "goal": "Jaka jest reszta z dzielenia 5671 przez 12? Podaj samą liczbę.",
+   "tape": [
+    "5671",
+    "12"
+   ],
+   "answer": 7,
+   "tape_text": [
+    "5671",
+    "12"
+   ]
+  },
+  {
+   "goal": "Jaka jest reszta z dzielenia 961 przez 4? Podaj samą liczbę.",
+   "tape": [
+    "961",
+    "4"
+   ],
+   "answer": 1,
+   "tape_text": [
+    "961",
+    "4"
+   ]
+  },
+  {
+   "goal": "Jaka jest reszta z dzielenia 103 przez 12? Podaj samą liczbę.",
+   "tape": [
+    "103",
+    "12"
+   ],
+   "answer": 7,
+   "tape_text": [
+    "103",
+    "12"
+   ]
+  },
+  {
+   "goal": "Jaka jest reszta z dzielenia 2578 przez 11? Podaj samą liczbę.",
+   "tape": [
+    "2578",
+    "11"
+   ],
+   "answer": 4,
+   "tape_text": [
+    "2578",
+    "11"
+   ]
+  },
+  {
+   "goal": "Jaka jest reszta z dzielenia 1762 przez 8? Podaj samą liczbę.",
+   "tape": [
+    "1762",
+    "8"
+   ],
+   "answer": 2,
+   "tape_text": [
+    "1762",
+    "8"
+   ]
+  },
+  {
+   "goal": "Jaka jest reszta z dzielenia 517 przez 4? Podaj samą liczbę.",
+   "tape": [
+    "517",
+    "4"
+   ],
+   "answer": 1,
+   "tape_text": [
+    "517",
+    "4"
+   ]
+  },
+  {
+   "goal": "Jaka jest reszta z dzielenia 3507 przez 12? Podaj samą liczbę.",
+   "tape": [
+    "3507",
+    "12"
+   ],
+   "answer": 3,
+   "tape_text": [
+    "3507",
+    "12"
+   ]
+  },
+  {
+   "goal": "Jaka jest reszta z dzielenia 6264 przez 5? Podaj samą liczbę.",
+   "tape": [
+    "6264",
+    "5"
+   ],
+   "answer": 4,
+   "tape_text": [
+    "6264",
+    "5"
+   ]
+  },
+  {
+   "goal": "Jaka jest reszta z dzielenia 4232 przez 8? Podaj samą liczbę.",
+   "tape": [
+    "4232",
+    "8"
+   ],
+   "answer": 0,
+   "tape_text": [
+    "4232",
+    "8"
+   ]
+  },
+  {
+   "goal": "Jaka jest reszta z dzielenia 9967 przez 8? Podaj samą liczbę.",
+   "tape": [
+    "9967",
+    "8"
+   ],
+   "answer": 7,
+   "tape_text": [
+    "9967",
+    "8"
+   ]
+  },
+  {
+   "goal": "Jaka jest reszta z dzielenia 7868 przez 4? Podaj samą liczbę.",
+   "tape": [
+    "7868",
+    "4"
+   ],
+   "answer": 0,
+   "tape_text": [
+    "7868",
+    "4"
+   ]
+  },
+  {
+   "goal": "Jaka jest reszta z dzielenia 1989 przez 16? Podaj samą liczbę.",
+   "tape": [
+    "1989",
+    "16"
+   ],
+   "answer": 5,
+   "tape_text": [
+    "1989",
+    "16"
+   ]
+  },
+  {
+   "goal": "Jaka jest reszta z dzielenia 8096 przez 10? Podaj samą liczbę.",
+   "tape": [
+    "8096",
+    "10"
+   ],
+   "answer": 6,
+   "tape_text": [
+    "8096",
+    "10"
+   ]
+  },
+  {
+   "goal": "Jaka jest reszta z dzielenia 7970 przez 10? Podaj samą liczbę.",
+   "tape": [
+    "7970",
+    "10"
+   ],
+   "answer": 0,
+   "tape_text": [
+    "7970",
+    "10"
+   ]
+  },
+  {
+   "goal": "Jaka jest reszta z dzielenia 5209 przez 4? Podaj samą liczbę.",
+   "tape": [
+    "5209",
+    "4"
+   ],
+   "answer": 1,
+   "tape_text": [
+    "5209",
+    "4"
+   ]
+  },
+  {
+   "goal": "Jaka jest reszta z dzielenia 2461 przez 4? Podaj samą liczbę.",
+   "tape": [
+    "2461",
+    "4"
+   ],
+   "answer": 1,
+   "tape_text": [
+    "2461",
+    "4"
+   ]
+  },
+  {
+   "goal": "Jaka jest reszta z dzielenia 5713 przez 14? Podaj samą liczbę.",
+   "tape": [
+    "5713",
+    "14"
+   ],
+   "answer": 1,
+   "tape_text": [
+    "5713",
+    "14"
+   ]
+  },
+  {
+   "goal": "Jaka jest reszta z dzielenia 4437 przez 10? Podaj samą liczbę.",
+   "tape": [
+    "4437",
+    "10"
+   ],
+   "answer": 7,
+   "tape_text": [
+    "4437",
+    "10"
+   ]
+  },
+  {
+   "goal": "Jaka jest reszta z dzielenia 2745 przez 11? Podaj samą liczbę.",
+   "tape": [
+    "2745",
+    "11"
+   ],
+   "answer": 6,
+   "tape_text": [
+    "2745",
+    "11"
+   ]
+  },
+  {
+   "goal": "Jaka jest reszta z dzielenia 478 przez 6? Podaj samą liczbę.",
+   "tape": [
+    "478",
+    "6"
+   ],
+   "answer": 4,
+   "tape_text": [
+    "478",
+    "6"
+   ]
+  },
+  {
+   "goal": "Jaka jest reszta z dzielenia 8754 przez 8? Podaj samą liczbę.",
+   "tape": [
+    "8754",
+    "8"
+   ],
+   "answer": 2,
+   "tape_text": [
+    "8754",
+    "8"
+   ]
+  },
+  {
+   "goal": "Jaka jest reszta z dzielenia 2501 przez 14? Podaj samą liczbę.",
+   "tape": [
+    "2501",
+    "14"
+   ],
+   "answer": 9,
+   "tape_text": [
+    "2501",
+    "14"
+   ]
+  },
+  {
+   "goal": "Jaka jest reszta z dzielenia 8999 przez 17? Podaj samą liczbę.",
+   "tape": [
+    "8999",
+    "17"
+   ],
+   "answer": 6,
+   "tape_text": [
+    "8999",
+    "17"
+   ]
+  },
+  {
+   "goal": "Jaka jest reszta z dzielenia 543 przez 15? Podaj samą liczbę.",
+   "tape": [
+    "543",
+    "15"
+   ],
+   "answer": 3,
+   "tape_text": [
+    "543",
+    "15"
+   ]
+  },
+  {
+   "goal": "Jaka jest reszta z dzielenia 8752 przez 7? Podaj samą liczbę.",
+   "tape": [
+    "8752",
+    "7"
+   ],
+   "answer": 2,
+   "tape_text": [
+    "8752",
+    "7"
+   ]
+  },
+  {
+   "goal": "Jaka jest reszta z dzielenia 1591 przez 14? Podaj samą liczbę.",
+   "tape": [
+    "1591",
+    "14"
+   ],
+   "answer": 9,
+   "tape_text": [
+    "1591",
+    "14"
+   ]
+  },
+  {
+   "goal": "Jaka jest reszta z dzielenia 4378 przez 11? Podaj samą liczbę.",
+   "tape": [
+    "4378",
+    "11"
+   ],
+   "answer": 0,
+   "tape_text": [
+    "4378",
+    "11"
+   ]
+  },
+  {
+   "goal": "Jaka jest reszta z dzielenia 6108 przez 17? Podaj samą liczbę.",
+   "tape": [
+    "6108",
+    "17"
+   ],
+   "answer": 5,
+   "tape_text": [
+    "6108",
+    "17"
+   ]
+  },
+  {
+   "goal": "Jaka jest reszta z dzielenia 2836 przez 8? Podaj samą liczbę.",
+   "tape": [
+    "2836",
+    "8"
+   ],
+   "answer": 4,
+   "tape_text": [
+    "2836",
+    "8"
+   ]
+  },
+  {
+   "goal": "Jaka jest reszta z dzielenia 3750 przez 11? Podaj samą liczbę.",
+   "tape": [
+    "3750",
+    "11"
+   ],
+   "answer": 10,
+   "tape_text": [
+    "3750",
+    "11"
+   ]
+  },
+  {
+   "goal": "Jaka jest reszta z dzielenia 8973 przez 15? Podaj samą liczbę.",
+   "tape": [
+    "8973",
+    "15"
+   ],
+   "answer": 3,
+   "tape_text": [
+    "8973",
+    "15"
+   ]
+  },
+  {
+   "goal": "Jaka jest reszta z dzielenia 8336 przez 8? Podaj samą liczbę.",
+   "tape": [
+    "8336",
+    "8"
+   ],
+   "answer": 0,
+   "tape_text": [
+    "8336",
+    "8"
+   ]
+  },
+  {
+   "goal": "Jaka jest reszta z dzielenia 3754 przez 12? Podaj samą liczbę.",
+   "tape": [
+    "3754",
+    "12"
+   ],
+   "answer": 10,
+   "tape_text": [
+    "3754",
+    "12"
+   ]
+  },
+  {
+   "goal": "Jaka jest reszta z dzielenia 3297 przez 15? Podaj samą liczbę.",
+   "tape": [
+    "3297",
+    "15"
+   ],
+   "answer": 12,
+   "tape_text": [
+    "3297",
+    "15"
+   ]
+  },
+  {
+   "goal": "Jaka jest reszta z dzielenia 4022 przez 16? Podaj samą liczbę.",
+   "tape": [
+    "4022",
+    "16"
+   ],
+   "answer": 6,
+   "tape_text": [
+    "4022",
+    "16"
+   ]
+  },
+  {
+   "goal": "Jaka jest reszta z dzielenia 6664 przez 14? Podaj samą liczbę.",
+   "tape": [
+    "6664",
+    "14"
+   ],
+   "answer": 0,
+   "tape_text": [
+    "6664",
+    "14"
+   ]
+  },
+  {
+   "goal": "Jaka jest reszta z dzielenia 3814 przez 6? Podaj samą liczbę.",
+   "tape": [
+    "3814",
+    "6"
+   ],
+   "answer": 4,
+   "tape_text": [
+    "3814",
+    "6"
+   ]
+  },
+  {
+   "goal": "Jaka jest reszta z dzielenia 8580 przez 10? Podaj samą liczbę.",
+   "tape": [
+    "8580",
+    "10"
+   ],
+   "answer": 0,
+   "tape_text": [
+    "8580",
+    "10"
+   ]
+  },
+  {
+   "goal": "Jaka jest reszta z dzielenia 5925 przez 14? Podaj samą liczbę.",
+   "tape": [
+    "5925",
+    "14"
+   ],
+   "answer": 3,
+   "tape_text": [
+    "5925",
+    "14"
+   ]
+  },
+  {
+   "goal": "Jaka jest reszta z dzielenia 574 przez 3? Podaj samą liczbę.",
+   "tape": [
+    "574",
+    "3"
+   ],
+   "answer": 1,
+   "tape_text": [
+    "574",
+    "3"
+   ]
+  },
+  {
+   "goal": "Jaka jest reszta z dzielenia 4677 przez 10? Podaj samą liczbę.",
+   "tape": [
+    "4677",
+    "10"
+   ],
+   "answer": 7,
+   "tape_text": [
+    "4677",
+    "10"
+   ]
+  },
+  {
+   "goal": "Jaka jest reszta z dzielenia 4346 przez 6? Podaj samą liczbę.",
+   "tape": [
+    "4346",
+    "6"
+   ],
+   "answer": 2,
+   "tape_text": [
+    "4346",
+    "6"
+   ]
+  },
+  {
+   "goal": "Jaka jest reszta z dzielenia 5740 przez 10? Podaj samą liczbę.",
+   "tape": [
+    "5740",
+    "10"
+   ],
+   "answer": 0,
+   "tape_text": [
+    "5740",
+    "10"
+   ]
+  },
+  {
+   "goal": "Jaka jest reszta z dzielenia 5826 przez 8? Podaj samą liczbę.",
+   "tape": [
+    "5826",
+    "8"
+   ],
+   "answer": 2,
+   "tape_text": [
+    "5826",
+    "8"
+   ]
+  },
+  {
+   "goal": "Jaka jest reszta z dzielenia 1419 przez 6? Podaj samą liczbę.",
+   "tape": [
+    "1419",
+    "6"
+   ],
+   "answer": 3,
+   "tape_text": [
+    "1419",
+    "6"
+   ]
+  },
+  {
+   "goal": "Jaka jest reszta z dzielenia 1773 przez 6? Podaj samą liczbę.",
+   "tape": [
+    "1773",
+    "6"
+   ],
+   "answer": 3,
+   "tape_text": [
+    "1773",
+    "6"
+   ]
+  },
+  {
+   "goal": "Jaka jest reszta z dzielenia 7801 przez 6? Podaj samą liczbę.",
+   "tape": [
+    "7801",
+    "6"
+   ],
+   "answer": 1,
+   "tape_text": [
+    "7801",
+    "6"
+   ]
+  },
+  {
+   "goal": "Jaka jest reszta z dzielenia 5633 przez 6? Podaj samą liczbę.",
+   "tape": [
+    "5633",
+    "6"
+   ],
+   "answer": 5,
+   "tape_text": [
+    "5633",
+    "6"
+   ]
+  },
+  {
+   "goal": "Jaka jest reszta z dzielenia 8007 przez 12? Podaj samą liczbę.",
+   "tape": [
+    "8007",
+    "12"
+   ],
+   "answer": 3,
+   "tape_text": [
+    "8007",
+    "12"
+   ]
+  },
+  {
+   "goal": "Jaka jest reszta z dzielenia 131 przez 10? Podaj samą liczbę.",
+   "tape": [
+    "131",
+    "10"
+   ],
+   "answer": 1,
+   "tape_text": [
+    "131",
+    "10"
+   ]
+  }
+ ]
+}

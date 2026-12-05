@@ -1,0 +1,62 @@
+{
+ "n_train": 100,
+ "n_eval": 40,
+ "max_digits": 4,
+ "ce": 6.988883001213253e-07,
+ "exact_base": 0,
+ "exact_reader": 40,
+ "gen_base_ok": 0,
+ "gen_reader_ok": 3,
+ "gen": [
+  {
+   "goal": "Ile to 63% z 7800? Podaj samą liczbę.",
+   "answer": "4914",
+   "base": "63% z 7",
+   "reader": "4914",
+   "base_ok": false,
+   "reader_ok": true,
+   "base_digits": "637",
+   "reader_digits": "4914",
+   "base_ok_norm": false,
+   "reader_ok_norm": true
+  },
+  {
+   "goal": "Ile to 90% z 7100? Podaj samą liczbę.",
+   "answer": "6390",
+   "base": "90% z 7",
+   "reader": "6390",
+   "base_ok": false,
+   "reader_ok": true,
+   "base_digits": "907",
+   "reader_digits": "6390",
+   "base_ok_norm": false,
+   "reader_ok_norm": true
+  },
+  {
+   "goal": "Ile to 94% z 7300? Podaj samą liczbę.",
+   "answer": "6862",
+   "base": "94% to 0",
+   "reader": "6862",
+   "base_ok": false,
+   "reader_ok": true,
+   "base_digits": "940",
+   "reader_digits": "6862",
+   "base_ok_norm": false,
+   "reader_ok_norm": true
+  },
+  {
+   "goal": "Ile to 24% z 6900? Podaj samą liczbę.",
+   "answer": "1656",
+   "base": "24% z 69",
+   "reader": "1 65 6",
+   "base_ok": false,
+   "reader_ok": false,
+   "base_digits": "2469",
+   "reader_digits": "1656",
+   "base_ok_norm": false,
+   "reader_ok_norm": true
+  }
+ ],
+ "gen_base_ok_norm": 0,
+ "gen_reader_ok_norm": 4
+}

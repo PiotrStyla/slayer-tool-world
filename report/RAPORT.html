@@ -1,0 +1,143 @@
+<!doctype html>
+<html lang="pl">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Slayer 1B + taśma w forward passie — raport</title>
+<style>
+  :root{
+    --ink:#12161c; --muted:#5b6672; --line:#e2e6ea; --bg:#fbfbfa; --card:#fff;
+    --accent:#0b6b53; --warn:#a8431d; --ok:#0b6b53;
+  }
+  *{box-sizing:border-box}
+  body{margin:0;background:var(--bg);color:var(--ink);
+       font:16px/1.55 -apple-system,BlinkMacSystemFont,"Segoe UI",Roboto,Helvetica,Arial,sans-serif}
+  main{max-width:860px;margin:0 auto;padding:56px 24px 80px}
+  header{border-bottom:2px solid var(--ink);padding-bottom:20px;margin-bottom:36px}
+  .kicker{font-size:12px;letter-spacing:.14em;text-transform:uppercase;color:var(--muted);margin-bottom:10px}
+  h1{font-size:34px;line-height:1.15;margin:0 0 10px;letter-spacing:-.02em}
+  .sub{color:var(--muted);font-size:17px;margin:0}
+  h2{font-size:20px;margin:44px 0 12px;letter-spacing:-.01em}
+  h3{font-size:16px;margin:26px 0 8px}
+  p{margin:10px 0}
+  .hero{display:flex;gap:28px;align-items:baseline;flex-wrap:wrap;
+        background:var(--card);border:1px solid var(--line);border-radius:12px;padding:22px 24px;margin:26px 0}
+  .big{font-size:56px;font-weight:700;letter-spacing:-.03em;line-height:1;color:var(--accent)}
+  .hero p{margin:0;max-width:520px;color:var(--muted)}
+  table{width:100%;border-collapse:collapse;margin:14px 0;font-size:15px}
+  th,td{text-align:left;padding:8px 10px;border-bottom:1px solid var(--line);vertical-align:top}
+  th{font-size:12px;letter-spacing:.06em;text-transform:uppercase;color:var(--muted);font-weight:600}
+  td.n,th.n{text-align:right;font-variant-numeric:tabular-nums}
+  code{font:14px/1.5 ui-monospace,SFMono-Regular,Menlo,Consolas,monospace;
+       background:#f1f3f5;padding:1px 5px;border-radius:4px}
+  pre{background:#12161c;color:#e8ecef;padding:16px 18px;border-radius:10px;overflow:auto;
+      font:13px/1.6 ui-monospace,SFMono-Regular,Menlo,Consolas,monospace}
+  pre b{color:#7fd1b0;font-weight:600}
+  .grid{display:grid;grid-template-columns:1fr 1fr;gap:16px}
+  .card{background:var(--card);border:1px solid var(--line);border-radius:10px;padding:16px 18px}
+  .card h4{margin:0 0 6px;font-size:14px;letter-spacing:.04em;text-transform:uppercase;color:var(--muted)}
+  .ok{color:var(--ok);font-weight:600}
+  .bad{color:var(--warn);font-weight:600}
+  ul{margin:10px 0;padding-left:22px}
+  li{margin:6px 0}
+  .note{border-left:3px solid var(--accent);padding:4px 0 4px 16px;color:var(--muted);margin:18px 0}
+  footer{margin-top:56px;padding-top:18px;border-top:1px solid var(--line);color:var(--muted);font-size:13px}
+  a{color:var(--ink)}
+  @media print{body{background:#fff}main{padding:0}.hero,table{break-inside:avoid}}
+</style>
+</head>
+<body>
+<main>
+<header>
+  <div class="kicker">SlayerLab · pomiar · grudzień 2026</div>
+  <h1>Taśma w forward passie na Slayerze 1B</h1>
+  <p class="sub">Czy <em>A Tool in the Forward Pass</em> (arXiv 2611.00783) da się wpiąć w Slayer1B 1.10 Instruct
+  — i co z tego realnie wychodzi. Wszystko zmierzone na prawdziwych wagach, na CPU.</p>
+</header>
+
+<div class="hero">
+  <div class="big">28×</div>
+  <p><strong>24,4 s vs 682 s</strong> na tym samym zadaniu (<code>18% z 2450</code>) i tym samym CPU.
+  Trzy wygenerowane tokeny zamiast czterdziestu ośmiu. Wynik identyczny: <strong>441</strong>.</p>
+</div>
+
+<h2>Co było mierzone</h2>
+<ul>
+  <li>model: <code>SlayerLab/Slayer1B-1.10-Instruct-30.11</code>, 4,00 GiB, sha256 zgodny z kartą (step 21450),</li>
+  <li>zadania: 18 zadań z repo <a href="https://github.com/PiotrStyla/slayer-tool-world">slayer-tool-world</a>,
+      prawdziwy protokół ChatML + Hermes tools, host waliduje wywołania,</li>
+  <li>host: CPU, 8 wątków, fp32, ~5,3 s na token dekodowania.</li>
+</ul>
+
+<h2>1. Model bez taśmy: decyzje dobre, arytmetyka nie</h2>
+<table>
+  <tr><th>zadanie</th><th>wynik</th><th class="n">tokeny</th><th class="n">czas</th><th>przyczyna</th></tr>
+  <tr><td><code>pct</code></td><td class="ok">PASS</td><td class="n">48</td><td class="n">682 s</td><td>—</td></tr>
+  <tr><td><code>eur</code></td><td class="bad">fail</td><td class="n">54</td><td class="n">753 s</td><td>kurs podany jako kwota</td></tr>
+  <tr><td><code>multi</code></td><td class="bad">fail</td><td class="n">106</td><td class="n">1030 s</td><td>zgubiony mnożnik</td></tr>
+  <tr><td><code>shops</code></td><td class="bad">fail</td><td class="n">164</td><td class="n">242 s</td><td>bezsensowne wyrażenie</td></tr>
+  <tr><td><code>price</code></td><td class="ok">PASS</td><td class="n">108</td><td class="n">104 s</td><td>—</td></tr>
+  <tr><td><code>chf</code></td><td class="ok">PASS</td><td class="n">59</td><td class="n">50 s</td><td>—</td></tr>
+</table>
+<p><strong>3/6 zaliczone, 6/6 decyzji „narzędzie czy nie", 0 interwencji guarda.</strong>
+Wszystkie porażki to błędy złożenia obliczenia, nie protokołu.</p>
+<p>W całym zestawie 18 zadań tekst wywołań to <strong>64% generowanych tokenów</strong>
+(a same <code>calc</code>/<code>fx</code> — 43%).</p>
+
+<h2>2. Cztery elementy mechanizmu — każdy zmierzony osobno</h2>
+<table>
+  <tr><th>element</th><th>pomiar</th><th>wynik</th></tr>
+  <tr><td>writer: hidden states → taśma</td><td>3 szablony, 50 held-out każdy</td><td class="ok">96–100%, kontrola 0%</td></tr>
+  <tr><td>reduktor: exact code na taśmie</td><td>7 tape'owalnych zadań</td><td class="ok">7/7 PASS</td></tr>
+  <tr><td>reader, jeden symbol (<code>mod</code>, 0–12)</td><td>40 held-out, argmax pierwszego tokenu</td><td class="ok">0,0% → 97,5%</td></tr>
+  <tr><td>bramka „taśma czy wprost"</td><td>58 promptów, 6-fold CV</td><td class="ok">98,3%</td></tr>
+</table>
+
+<h3>Gdzie mechanizm się zatrzymuje</h3>
+<p>Odpowiedzi wielocyfrowe (<code>441</code>, <code>4914</code>) nie działają, gdy reader dostaje
+<em>wartość</em> — pięć wariantów, najlepszy 2/40. Funkcja „wynik → cyfra" jest piłokształtna,
+więc model uczy się tabeli, nie funkcji (GRU: CE 0,008 na treningu, 2/40 na held-out).</p>
+<p><strong>Ale wystarczy podać readerowi cyfry</strong> (<code>4,9,1</code>) zamiast wartości:
+<strong>40/40</strong> teacher-forced i 4/4 w generacji. To 10-symbolowy alfabet — dokładnie
+zakres z papieru. Ograniczenie jest w interfejsie, nie w modelu.</p>
+
+<h2>3. Co to znaczy praktycznie</h2>
+<div class="grid">
+  <div class="card">
+    <h4>Dostajesz</h4>
+    <ul>
+      <li>28× krótszy czas zadania na CPU,</li>
+      <li>16× mniej generowanych tokenów,</li>
+      <li>zero błędów formatu wywołania narzędzia,</li>
+      <li>host zostaje zamrożony — żadnych danych treningowych Fabryki.</li>
+    </ul>
+  </div>
+  <div class="card">
+    <h4>Nie dostajesz</h4>
+    <ul>
+      <li>„modelu, który liczy" — wynik nadal pochodzi z kodu,</li>
+      <li>poprawy faktów, bezpieczeństwa, ogólnej inteligencji,</li>
+      <li>gotowca na kwoty z przecinkiem (<code>171,20 zł</code>),</li>
+      <li>wpięcia w grę — to trzeba dopisać.</li>
+    </ul>
+  </div>
+</div>
+
+<h2>4. Werdykt</h2>
+<p>Praca jest na Slayerze <strong>w pełni wykonalna</strong> i daje realny zysk, ale zysk jest
+<strong>operacyjny, nie poznawczy</strong>: znika narzut dekodowania wywołania, nie pojawia się
+nowa umiejętność. Warunek, którego papier nie omawia — przy odpowiedziach wielocyfrowych reader
+musi dostawać cyfry, nie wartość.</p>
+<div class="note">Najciekawszy wątek na przyszłość: taśma obejmuje tylko odpowiedzi jednoznaczne.
+Kwoty i formaty (<code>171,20 zł</code>) wymagają innego kodowania wyniku, a bramka wymaga
+rozszerzenia z 58 promptów na cały zestaw zadań.</div>
+
+<footer>
+  Repo i skrypty: <a href="https://github.com/PiotrStyla/slayer-tool-world">github.com/PiotrStyla/slayer-tool-world</a> ·
+  wyniki w <code>results/</code> ·
+  papier: <a href="https://arxiv.org/abs/2611.00783">arXiv 2611.00783</a> ·
+  model: SlayerLab / Fabryka AI, apache-2.0.
+</footer>
+</main>
+</body>
+</html>

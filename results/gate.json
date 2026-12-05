@@ -1,0 +1,12 @@
+{
+ "n": 58,
+ "cv_accuracy": 0.9827586206896551,
+ "misses": [
+  {
+   "src": "task:chf",
+   "goal": "Jaki jest kurs franka szwajcarskiego?",
+   "want": 1,
+   "p": 0.22746680676937103
+  }
+ ]
+}

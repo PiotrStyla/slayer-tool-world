@@ -1,0 +1,132 @@
+{
+ "n_train": 160,
+ "n_eval": 40,
+ "gen_eval": 10,
+ "tape_ok_train": 160,
+ "first_token_base": 0.0,
+ "first_token_reader": 0.9750000238418579,
+ "gen_base_ok": 0,
+ "gen_reader_ok": 10,
+ "gen": [
+  {
+   "goal": "Jaka jest reszta z dzielenia 3226 przez 9? Podaj samą liczbę.",
+   "answer": "4",
+   "tape": [
+    "3226",
+    "9"
+   ],
+   "base_tok": "3",
+   "reader_tok": "4",
+   "base_ok": false,
+   "reader_ok": true
+  },
+  {
+   "goal": "Jaka jest reszta z dzielenia 8451 przez 6? Podaj samą liczbę.",
+   "answer": "3",
+   "tape": [
+    "8451",
+    "6"
+   ],
+   "base_tok": "8",
+   "reader_tok": "3",
+   "base_ok": false,
+   "reader_ok": true
+  },
+  {
+   "goal": "Jaka jest reszta z dzielenia 1405 przez 7? Podaj samą liczbę.",
+   "answer": "5",
+   "tape": [
+    "1405",
+    "7"
+   ],
+   "base_tok": "14",
+   "reader_tok": "5",
+   "base_ok": false,
+   "reader_ok": true
+  },
+  {
+   "goal": "Jaka jest reszta z dzielenia 4889 przez 5? Podaj samą liczbę.",
+   "answer": "4",
+   "tape": [
+    "4889",
+    "5"
+   ],
+   "base_tok": "48",
+   "reader_tok": "4",
+   "base_ok": false,
+   "reader_ok": true
+  },
+  {
+   "goal": "Jaka jest reszta z dzielenia 1769 przez 13? Podaj samą liczbę.",
+   "answer": "1",
+   "tape": [
+    "1769",
+    "13"
+   ],
+   "base_tok": "17",
+   "reader_tok": "1",
+   "base_ok": false,
+   "reader_ok": true
+  },
+  {
+   "goal": "Jaka jest reszta z dzielenia 2889 przez 10? Podaj samą liczbę.",
+   "answer": "9",
+   "tape": [
+    "2889",
+    "10"
+   ],
+   "base_tok": "28",
+   "reader_tok": "9",
+   "base_ok": false,
+   "reader_ok": true
+  },
+  {
+   "goal": "Jaka jest reszta z dzielenia 2786 przez 13? Podaj samą liczbę.",
+   "answer": "4",
+   "tape": [
+    "2786",
+    "13"
+   ],
+   "base_tok": "27",
+   "reader_tok": "4",
+   "base_ok": false,
+   "reader_ok": true
+  },
+  {
+   "goal": "Jaka jest reszta z dzielenia 9771 przez 13? Podaj samą liczbę.",
+   "answer": "8",
+   "tape": [
+    "9771",
+    "13"
+   ],
+   "base_tok": "97",
+   "reader_tok": "8",
+   "base_ok": false,
+   "reader_ok": true
+  },
+  {
+   "goal": "Jaka jest reszta z dzielenia 7040 przez 4? Podaj samą liczbę.",
+   "answer": "0",
+   "tape": [
+    "7040",
+    "4"
+   ],
+   "base_tok": "70",
+   "reader_tok": "0",
+   "base_ok": false,
+   "reader_ok": true
+  },
+  {
+   "goal": "Jaka jest reszta z dzielenia 4244 przez 6? Podaj samą liczbę.",
+   "answer": "2",
+   "tape": [
+    "4244",
+    "6"
+   ],
+   "base_tok": "4",
+   "reader_tok": "2",
+   "base_ok": false,
+   "reader_ok": true
+  }
+ ]
+}

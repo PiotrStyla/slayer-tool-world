@@ -1,0 +1,10 @@
+{
+ "n_train": 100,
+ "n_eval": 40,
+ "steps": 1500,
+ "ce": 0.00791057851165533,
+ "exact_base": 0,
+ "exact_reader": 2,
+ "tape_ok_train": 100,
+ "max_ans_tokens": 3
+}

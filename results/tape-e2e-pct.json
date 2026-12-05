@@ -1,0 +1,17 @@
+{
+ "task": "pct",
+ "goal": "Ile to 18% z 2450? Podaj samą liczbę.",
+ "tape": [
+  "18",
+  "2450"
+ ],
+ "reduced": "441",
+ "generated": "441",
+ "digits": "441",
+ "passed": true,
+ "forward_s": 20.4,
+ "decode_s": 3.9,
+ "total_s": 24.4,
+ "tool_path_s": 682.0,
+ "tool_path_tokens": 48
+}

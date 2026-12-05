@@ -1,0 +1,1811 @@
+{
+ "family": "pct",
+ "n": 150,
+ "holdout": 50,
+ "tape_exact": 0.96,
+ "control_tape_exact": 0.0,
+ "baseline_n": 0,
+ "baseline_exact": null,
+ "items": [
+  {
+   "goal": "Ile to 43% z 2100? Podaj samą liczbę.",
+   "tape": [
+    "43",
+    "2100"
+   ],
+   "answer": 903,
+   "tape_text": [
+    "43",
+    "2100"
+   ]
+  },
+  {
+   "goal": "Ile to 52% z 8500? Podaj samą liczbę.",
+   "tape": [
+    "52",
+    "8500"
+   ],
+   "answer": 4420,
+   "tape_text": [
+    "52",
+    "8500"
+   ]
+  },
+  {
+   "goal": "Ile to 8% z 1100? Podaj samą liczbę.",
+   "tape": [
+    "8",
+    "1100"
+   ],
+   "answer": 88,
+   "tape_text": [
+    "8",
+    "1100"
+   ]
+  },
+  {
+   "goal": "Ile to 70% z 1400? Podaj samą liczbę.",
+   "tape": [
+    "70",
+    "1400"
+   ],
+   "answer": 980,
+   "tape_text": [
+    "70",
+    "1400"
+   ]
+  },
+  {
+   "goal": "Ile to 48% z 7600? Podaj samą liczbę.",
+   "tape": [
+    "48",
+    "7600"
+   ],
+   "answer": 3648,
+   "tape_text": [
+    "48",
+    "7600"
+   ]
+  },
+  {
+   "goal": "Ile to 9% z 6600? Podaj samą liczbę.",
+   "tape": [
+    "9",
+    "6600"
+   ],
+   "answer": 594,
+   "tape_text": [
+    "9",
+    "6600"
+   ]
+  },
+  {
+   "goal": "Ile to 29% z 600? Podaj samą liczbę.",
+   "tape": [
+    "29",
+    "600"
+   ],
+   "answer": 174,
+   "tape_text": [
+    "29",
+    "600"
+   ]
+  },
+  {
+   "goal": "Ile to 13% z 5700? Podaj samą liczbę.",
+   "tape": [
+    "13",
+    "5700"
+   ],
+   "answer": 741,
+   "tape_text": [
+    "13",
+    "5700"
+   ]
+  },
+  {
+   "goal": "Ile to 55% z 1000? Podaj samą liczbę.",
+   "tape": [
+    "55",
+    "1000"
+   ],
+   "answer": 550,
+   "tape_text": [
+    "55",
+    "1000"
+   ]
+  },
+  {
+   "goal": "Ile to 32% z 1300? Podaj samą liczbę.",
+   "tape": [
+    "32",
+    "1300"
+   ],
+   "answer": 416,
+   "tape_text": [
+    "32",
+    "1300"
+   ]
+  },
+  {
+   "goal": "Ile to 72% z 5600? Podaj samą liczbę.",
+   "tape": [
+    "72",
+    "5600"
+   ],
+   "answer": 4032,
+   "tape_text": [
+    "72",
+    "5600"
+   ]
+  },
+  {
+   "goal": "Ile to 9% z 7400? Podaj samą liczbę.",
+   "tape": [
+    "9",
+    "7400"
+   ],
+   "answer": 666,
+   "tape_text": [
+    "9",
+    "7400"
+   ]
+  },
+  {
+   "goal": "Ile to 17% z 3000? Podaj samą liczbę.",
+   "tape": [
+    "17",
+    "3000"
+   ],
+   "answer": 510,
+   "tape_text": [
+    "17",
+    "3000"
+   ]
+  },
+  {
+   "goal": "Ile to 82% z 8200? Podaj samą liczbę.",
+   "tape": [
+    "82",
+    "8200"
+   ],
+   "answer": 6724,
+   "tape_text": [
+    "82",
+    "8200"
+   ]
+  },
+  {
+   "goal": "Ile to 76% z 900? Podaj samą liczbę.",
+   "tape": [
+    "76",
+    "900"
+   ],
+   "answer": 684,
+   "tape_text": [
+    "76",
+    "900"
+   ]
+  },
+  {
+   "goal": "Ile to 75% z 7600? Podaj samą liczbę.",
+   "tape": [
+    "75",
+    "7600"
+   ],
+   "answer": 5700,
+   "tape_text": [
+    "75",
+    "7600"
+   ]
+  },
+  {
+   "goal": "Ile to 52% z 800? Podaj samą liczbę.",
+   "tape": [
+    "52",
+    "800"
+   ],
+   "answer": 416,
+   "tape_text": [
+    "52",
+    "800"
+   ]
+  },
+  {
+   "goal": "Ile to 30% z 700? Podaj samą liczbę.",
+   "tape": [
+    "30",
+    "700"
+   ],
+   "answer": 210,
+   "tape_text": [
+    "30",
+    "700"
+   ]
+  },
+  {
+   "goal": "Ile to 73% z 1900? Podaj samą liczbę.",
+   "tape": [
+    "73",
+    "1900"
+   ],
+   "answer": 1387,
+   "tape_text": [
+    "73",
+    "1900"
+   ]
+  },
+  {
+   "goal": "Ile to 39% z 5500? Podaj samą liczbę.",
+   "tape": [
+    "39",
+    "5500"
+   ],
+   "answer": 2145,
+   "tape_text": [
+    "39",
+    "5500"
+   ]
+  },
+  {
+   "goal": "Ile to 20% z 7100? Podaj samą liczbę.",
+   "tape": [
+    "20",
+    "7100"
+   ],
+   "answer": 1420,
+   "tape_text": [
+    "20",
+    "7100"
+   ]
+  },
+  {
+   "goal": "Ile to 17% z 7500? Podaj samą liczbę.",
+   "tape": [
+    "17",
+    "7500"
+   ],
+   "answer": 1275,
+   "tape_text": [
+    "17",
+    "7500"
+   ]
+  },
+  {
+   "goal": "Ile to 41% z 7300? Podaj samą liczbę.",
+   "tape": [
+    "41",
+    "7300"
+   ],
+   "answer": 2993,
+   "tape_text": [
+    "41",
+    "7300"
+   ]
+  },
+  {
+   "goal": "Ile to 89% z 2500? Podaj samą liczbę.",
+   "tape": [
+    "89",
+    "2500"
+   ],
+   "answer": 2225,
+   "tape_text": [
+    "89",
+    "2500"
+   ]
+  },
+  {
+   "goal": "Ile to 15% z 7600? Podaj samą liczbę.",
+   "tape": [
+    "15",
+    "7600"
+   ],
+   "answer": 1140,
+   "tape_text": [
+    "15",
+    "7600"
+   ]
+  },
+  {
+   "goal": "Ile to 75% z 8300? Podaj samą liczbę.",
+   "tape": [
+    "75",
+    "8300"
+   ],
+   "answer": 6225,
+   "tape_text": [
+    "75",
+    "8300"
+   ]
+  },
+  {
+   "goal": "Ile to 26% z 4900? Podaj samą liczbę.",
+   "tape": [
+    "26",
+    "4900"
+   ],
+   "answer": 1274,
+   "tape_text": [
+    "26",
+    "4900"
+   ]
+  },
+  {
+   "goal": "Ile to 14% z 7200? Podaj samą liczbę.",
+   "tape": [
+    "14",
+    "7200"
+   ],
+   "answer": 1008,
+   "tape_text": [
+    "14",
+    "7200"
+   ]
+  },
+  {
+   "goal": "Ile to 93% z 1000? Podaj samą liczbę.",
+   "tape": [
+    "93",
+    "1000"
+   ],
+   "answer": 930,
+   "tape_text": [
+    "93",
+    "1000"
+   ]
+  },
+  {
+   "goal": "Ile to 74% z 900? Podaj samą liczbę.",
+   "tape": [
+    "74",
+    "900"
+   ],
+   "answer": 666,
+   "tape_text": [
+    "74",
+    "900"
+   ]
+  },
+  {
+   "goal": "Ile to 81% z 2800? Podaj samą liczbę.",
+   "tape": [
+    "81",
+    "2800"
+   ],
+   "answer": 2268,
+   "tape_text": [
+    "81",
+    "2800"
+   ]
+  },
+  {
+   "goal": "Ile to 65% z 8900? Podaj samą liczbę.",
+   "tape": [
+    "65",
+    "8900"
+   ],
+   "answer": 5785,
+   "tape_text": [
+    "65",
+    "8900"
+   ]
+  },
+  {
+   "goal": "Ile to 70% z 5600? Podaj samą liczbę.",
+   "tape": [
+    "70",
+    "5600"
+   ],
+   "answer": 3920,
+   "tape_text": [
+    "70",
+    "5600"
+   ]
+  },
+  {
+   "goal": "Ile to 42% z 6100? Podaj samą liczbę.",
+   "tape": [
+    "42",
+    "6100"
+   ],
+   "answer": 2562,
+   "tape_text": [
+    "42",
+    "6100"
+   ]
+  },
+  {
+   "goal": "Ile to 76% z 6000? Podaj samą liczbę.",
+   "tape": [
+    "76",
+    "6000"
+   ],
+   "answer": 4560,
+   "tape_text": [
+    "76",
+    "6000"
+   ]
+  },
+  {
+   "goal": "Ile to 48% z 4000? Podaj samą liczbę.",
+   "tape": [
+    "48",
+    "4000"
+   ],
+   "answer": 1920,
+   "tape_text": [
+    "48",
+    "4000"
+   ]
+  },
+  {
+   "goal": "Ile to 33% z 2500? Podaj samą liczbę.",
+   "tape": [
+    "33",
+    "2500"
+   ],
+   "answer": 825,
+   "tape_text": [
+    "33",
+    "2500"
+   ]
+  },
+  {
+   "goal": "Ile to 91% z 3300? Podaj samą liczbę.",
+   "tape": [
+    "91",
+    "3300"
+   ],
+   "answer": 3003,
+   "tape_text": [
+    "91",
+    "3300"
+   ]
+  },
+  {
+   "goal": "Ile to 12% z 7500? Podaj samą liczbę.",
+   "tape": [
+    "12",
+    "7500"
+   ],
+   "answer": 900,
+   "tape_text": [
+    "12",
+    "7500"
+   ]
+  },
+  {
+   "goal": "Ile to 40% z 6900? Podaj samą liczbę.",
+   "tape": [
+    "40",
+    "6900"
+   ],
+   "answer": 2760,
+   "tape_text": [
+    "40",
+    "6900"
+   ]
+  },
+  {
+   "goal": "Ile to 65% z 4500? Podaj samą liczbę.",
+   "tape": [
+    "65",
+    "4500"
+   ],
+   "answer": 2925,
+   "tape_text": [
+    "65",
+    "4500"
+   ]
+  },
+  {
+   "goal": "Ile to 95% z 5900? Podaj samą liczbę.",
+   "tape": [
+    "95",
+    "5900"
+   ],
+   "answer": 5605,
+   "tape_text": [
+    "95",
+    "5900"
+   ]
+  },
+  {
+   "goal": "Ile to 38% z 7900? Podaj samą liczbę.",
+   "tape": [
+    "38",
+    "7900"
+   ],
+   "answer": 3002,
+   "tape_text": [
+    "38",
+    "7900"
+   ]
+  },
+  {
+   "goal": "Ile to 11% z 1700? Podaj samą liczbę.",
+   "tape": [
+    "11",
+    "1700"
+   ],
+   "answer": 187,
+   "tape_text": [
+    "11",
+    "1700"
+   ]
+  },
+  {
+   "goal": "Ile to 67% z 5500? Podaj samą liczbę.",
+   "tape": [
+    "67",
+    "5500"
+   ],
+   "answer": 3685,
+   "tape_text": [
+    "67",
+    "5500"
+   ]
+  },
+  {
+   "goal": "Ile to 23% z 4500? Podaj samą liczbę.",
+   "tape": [
+    "23",
+    "4500"
+   ],
+   "answer": 1035,
+   "tape_text": [
+    "23",
+    "4500"
+   ]
+  },
+  {
+   "goal": "Ile to 21% z 6400? Podaj samą liczbę.",
+   "tape": [
+    "21",
+    "6400"
+   ],
+   "answer": 1344,
+   "tape_text": [
+    "21",
+    "6400"
+   ]
+  },
+  {
+   "goal": "Ile to 55% z 700? Podaj samą liczbę.",
+   "tape": [
+    "55",
+    "700"
+   ],
+   "answer": 385,
+   "tape_text": [
+    "55",
+    "700"
+   ]
+  },
+  {
+   "goal": "Ile to 87% z 1100? Podaj samą liczbę.",
+   "tape": [
+    "87",
+    "1100"
+   ],
+   "answer": 957,
+   "tape_text": [
+    "87",
+    "1100"
+   ]
+  },
+  {
+   "goal": "Ile to 73% z 7500? Podaj samą liczbę.",
+   "tape": [
+    "73",
+    "7500"
+   ],
+   "answer": 5475,
+   "tape_text": [
+    "73",
+    "7500"
+   ]
+  },
+  {
+   "goal": "Ile to 42% z 4500? Podaj samą liczbę.",
+   "tape": [
+    "42",
+    "4500"
+   ],
+   "answer": 1890,
+   "tape_text": [
+    "42",
+    "4500"
+   ]
+  },
+  {
+   "goal": "Ile to 90% z 4600? Podaj samą liczbę.",
+   "tape": [
+    "90",
+    "4600"
+   ],
+   "answer": 4140,
+   "tape_text": [
+    "90",
+    "4600"
+   ]
+  },
+  {
+   "goal": "Ile to 78% z 6500? Podaj samą liczbę.",
+   "tape": [
+    "78",
+    "6500"
+   ],
+   "answer": 5070,
+   "tape_text": [
+    "78",
+    "6500"
+   ]
+  },
+  {
+   "goal": "Ile to 76% z 6000? Podaj samą liczbę.",
+   "tape": [
+    "76",
+    "6000"
+   ],
+   "answer": 4560,
+   "tape_text": [
+    "76",
+    "6000"
+   ]
+  },
+  {
+   "goal": "Ile to 10% z 1300? Podaj samą liczbę.",
+   "tape": [
+    "10",
+    "1300"
+   ],
+   "answer": 130,
+   "tape_text": [
+    "10",
+    "1300"
+   ]
+  },
+  {
+   "goal": "Ile to 36% z 6200? Podaj samą liczbę.",
+   "tape": [
+    "36",
+    "6200"
+   ],
+   "answer": 2232,
+   "tape_text": [
+    "36",
+    "6200"
+   ]
+  },
+  {
+   "goal": "Ile to 91% z 8700? Podaj samą liczbę.",
+   "tape": [
+    "91",
+    "8700"
+   ],
+   "answer": 7917,
+   "tape_text": [
+    "91",
+    "8700"
+   ]
+  },
+  {
+   "goal": "Ile to 10% z 900? Podaj samą liczbę.",
+   "tape": [
+    "10",
+    "900"
+   ],
+   "answer": 90,
+   "tape_text": [
+    "10",
+    "900"
+   ]
+  },
+  {
+   "goal": "Ile to 95% z 4100? Podaj samą liczbę.",
+   "tape": [
+    "95",
+    "4100"
+   ],
+   "answer": 3895,
+   "tape_text": [
+    "95",
+    "4100"
+   ]
+  },
+  {
+   "goal": "Ile to 84% z 7500? Podaj samą liczbę.",
+   "tape": [
+    "84",
+    "7500"
+   ],
+   "answer": 6300,
+   "tape_text": [
+    "84",
+    "7500"
+   ]
+  },
+  {
+   "goal": "Ile to 89% z 5900? Podaj samą liczbę.",
+   "tape": [
+    "89",
+    "5900"
+   ],
+   "answer": 5251,
+   "tape_text": [
+    "89",
+    "5900"
+   ]
+  },
+  {
+   "goal": "Ile to 38% z 5100? Podaj samą liczbę.",
+   "tape": [
+    "38",
+    "5100"
+   ],
+   "answer": 1938,
+   "tape_text": [
+    "38",
+    "5100"
+   ]
+  },
+  {
+   "goal": "Ile to 87% z 4600? Podaj samą liczbę.",
+   "tape": [
+    "87",
+    "4600"
+   ],
+   "answer": 4002,
+   "tape_text": [
+    "87",
+    "4600"
+   ]
+  },
+  {
+   "goal": "Ile to 4% z 6100? Podaj samą liczbę.",
+   "tape": [
+    "4",
+    "6100"
+   ],
+   "answer": 244,
+   "tape_text": [
+    "4",
+    "6100"
+   ]
+  },
+  {
+   "goal": "Ile to 47% z 2300? Podaj samą liczbę.",
+   "tape": [
+    "47",
+    "2300"
+   ],
+   "answer": 1081,
+   "tape_text": [
+    "47",
+    "2300"
+   ]
+  },
+  {
+   "goal": "Ile to 80% z 1600? Podaj samą liczbę.",
+   "tape": [
+    "80",
+    "1600"
+   ],
+   "answer": 1280,
+   "tape_text": [
+    "80",
+    "1600"
+   ]
+  },
+  {
+   "goal": "Ile to 65% z 900? Podaj samą liczbę.",
+   "tape": [
+    "65",
+    "900"
+   ],
+   "answer": 585,
+   "tape_text": [
+    "65",
+    "900"
+   ]
+  },
+  {
+   "goal": "Ile to 29% z 3800? Podaj samą liczbę.",
+   "tape": [
+    "29",
+    "3800"
+   ],
+   "answer": 1102,
+   "tape_text": [
+    "29",
+    "3800"
+   ]
+  },
+  {
+   "goal": "Ile to 18% z 3300? Podaj samą liczbę.",
+   "tape": [
+    "18",
+    "3300"
+   ],
+   "answer": 594,
+   "tape_text": [
+    "18",
+    "3300"
+   ]
+  },
+  {
+   "goal": "Ile to 52% z 5200? Podaj samą liczbę.",
+   "tape": [
+    "52",
+    "5200"
+   ],
+   "answer": 2704,
+   "tape_text": [
+    "52",
+    "5200"
+   ]
+  },
+  {
+   "goal": "Ile to 65% z 1200? Podaj samą liczbę.",
+   "tape": [
+    "65",
+    "1200"
+   ],
+   "answer": 780,
+   "tape_text": [
+    "65",
+    "1200"
+   ]
+  },
+  {
+   "goal": "Ile to 23% z 5900? Podaj samą liczbę.",
+   "tape": [
+    "23",
+    "5900"
+   ],
+   "answer": 1357,
+   "tape_text": [
+    "23",
+    "5900"
+   ]
+  },
+  {
+   "goal": "Ile to 53% z 7200? Podaj samą liczbę.",
+   "tape": [
+    "53",
+    "7200"
+   ],
+   "answer": 3816,
+   "tape_text": [
+    "53",
+    "7200"
+   ]
+  },
+  {
+   "goal": "Ile to 37% z 1900? Podaj samą liczbę.",
+   "tape": [
+    "37",
+    "1900"
+   ],
+   "answer": 703,
+   "tape_text": [
+    "37",
+    "1900"
+   ]
+  },
+  {
+   "goal": "Ile to 57% z 7200? Podaj samą liczbę.",
+   "tape": [
+    "57",
+    "7200"
+   ],
+   "answer": 4104,
+   "tape_text": [
+    "57",
+    "7200"
+   ]
+  },
+  {
+   "goal": "Ile to 37% z 5500? Podaj samą liczbę.",
+   "tape": [
+    "37",
+    "5500"
+   ],
+   "answer": 2035,
+   "tape_text": [
+    "37",
+    "5500"
+   ]
+  },
+  {
+   "goal": "Ile to 47% z 8900? Podaj samą liczbę.",
+   "tape": [
+    "47",
+    "8900"
+   ],
+   "answer": 4183,
+   "tape_text": [
+    "47",
+    "8900"
+   ]
+  },
+  {
+   "goal": "Ile to 50% z 3100? Podaj samą liczbę.",
+   "tape": [
+    "50",
+    "3100"
+   ],
+   "answer": 1550,
+   "tape_text": [
+    "50",
+    "3100"
+   ]
+  },
+  {
+   "goal": "Ile to 21% z 1200? Podaj samą liczbę.",
+   "tape": [
+    "21",
+    "1200"
+   ],
+   "answer": 252,
+   "tape_text": [
+    "21",
+    "1200"
+   ]
+  },
+  {
+   "goal": "Ile to 24% z 2100? Podaj samą liczbę.",
+   "tape": [
+    "24",
+    "2100"
+   ],
+   "answer": 504,
+   "tape_text": [
+    "24",
+    "2100"
+   ]
+  },
+  {
+   "goal": "Ile to 31% z 8600? Podaj samą liczbę.",
+   "tape": [
+    "31",
+    "8600"
+   ],
+   "answer": 2666,
+   "tape_text": [
+    "31",
+    "8600"
+   ]
+  },
+  {
+   "goal": "Ile to 31% z 300? Podaj samą liczbę.",
+   "tape": [
+    "31",
+    "300"
+   ],
+   "answer": 93,
+   "tape_text": [
+    "31",
+    "300"
+   ]
+  },
+  {
+   "goal": "Ile to 64% z 7700? Podaj samą liczbę.",
+   "tape": [
+    "64",
+    "7700"
+   ],
+   "answer": 4928,
+   "tape_text": [
+    "64",
+    "7700"
+   ]
+  },
+  {
+   "goal": "Ile to 25% z 3500? Podaj samą liczbę.",
+   "tape": [
+    "25",
+    "3500"
+   ],
+   "answer": 875,
+   "tape_text": [
+    "25",
+    "3500"
+   ]
+  },
+  {
+   "goal": "Ile to 38% z 200? Podaj samą liczbę.",
+   "tape": [
+    "38",
+    "200"
+   ],
+   "answer": 76,
+   "tape_text": [
+    "38",
+    "200"
+   ]
+  },
+  {
+   "goal": "Ile to 20% z 5500? Podaj samą liczbę.",
+   "tape": [
+    "20",
+    "5500"
+   ],
+   "answer": 1100,
+   "tape_text": [
+    "20",
+    "5500"
+   ]
+  },
+  {
+   "goal": "Ile to 70% z 4900? Podaj samą liczbę.",
+   "tape": [
+    "70",
+    "4900"
+   ],
+   "answer": 3430,
+   "tape_text": [
+    "70",
+    "4900"
+   ]
+  },
+  {
+   "goal": "Ile to 80% z 7400? Podaj samą liczbę.",
+   "tape": [
+    "80",
+    "7400"
+   ],
+   "answer": 5920,
+   "tape_text": [
+    "80",
+    "7400"
+   ]
+  },
+  {
+   "goal": "Ile to 42% z 1800? Podaj samą liczbę.",
+   "tape": [
+    "42",
+    "1800"
+   ],
+   "answer": 756,
+   "tape_text": [
+    "42",
+    "1800"
+   ]
+  },
+  {
+   "goal": "Ile to 90% z 6700? Podaj samą liczbę.",
+   "tape": [
+    "90",
+    "6700"
+   ],
+   "answer": 6030,
+   "tape_text": [
+    "90",
+    "6700"
+   ]
+  },
+  {
+   "goal": "Ile to 81% z 8500? Podaj samą liczbę.",
+   "tape": [
+    "81",
+    "8500"
+   ],
+   "answer": 6885,
+   "tape_text": [
+    "81",
+    "8500"
+   ]
+  },
+  {
+   "goal": "Ile to 88% z 800? Podaj samą liczbę.",
+   "tape": [
+    "88",
+    "800"
+   ],
+   "answer": 704,
+   "tape_text": [
+    "88",
+    "800"
+   ]
+  },
+  {
+   "goal": "Ile to 60% z 8900? Podaj samą liczbę.",
+   "tape": [
+    "60",
+    "8900"
+   ],
+   "answer": 5340,
+   "tape_text": [
+    "60",
+    "8900"
+   ]
+  },
+  {
+   "goal": "Ile to 73% z 5200? Podaj samą liczbę.",
+   "tape": [
+    "73",
+    "5200"
+   ],
+   "answer": 3796,
+   "tape_text": [
+    "73",
+    "5200"
+   ]
+  },
+  {
+   "goal": "Ile to 52% z 5300? Podaj samą liczbę.",
+   "tape": [
+    "52",
+    "5300"
+   ],
+   "answer": 2756,
+   "tape_text": [
+    "52",
+    "5300"
+   ]
+  },
+  {
+   "goal": "Ile to 52% z 1500? Podaj samą liczbę.",
+   "tape": [
+    "52",
+    "1500"
+   ],
+   "answer": 780,
+   "tape_text": [
+    "52",
+    "1500"
+   ]
+  },
+  {
+   "goal": "Ile to 63% z 8300? Podaj samą liczbę.",
+   "tape": [
+    "63",
+    "8300"
+   ],
+   "answer": 5229,
+   "tape_text": [
+    "63",
+    "8300"
+   ]
+  },
+  {
+   "goal": "Ile to 53% z 900? Podaj samą liczbę.",
+   "tape": [
+    "53",
+    "900"
+   ],
+   "answer": 477,
+   "tape_text": [
+    "53",
+    "900"
+   ]
+  },
+  {
+   "goal": "Ile to 26% z 1000? Podaj samą liczbę.",
+   "tape": [
+    "26",
+    "1000"
+   ],
+   "answer": 260,
+   "tape_text": [
+    "26",
+    "1000"
+   ]
+  },
+  {
+   "goal": "Ile to 28% z 5800? Podaj samą liczbę.",
+   "tape": [
+    "28",
+    "5800"
+   ],
+   "answer": 1624,
+   "tape_text": [
+    "28",
+    "5800"
+   ]
+  },
+  {
+   "goal": "Ile to 22% z 1600? Podaj samą liczbę.",
+   "tape": [
+    "22",
+    "1600"
+   ],
+   "answer": 352,
+   "tape_text": [
+    "22",
+    "1600"
+   ]
+  },
+  {
+   "goal": "Ile to 45% z 7800? Podaj samą liczbę.",
+   "tape": [
+    "45",
+    "7800"
+   ],
+   "answer": 3510,
+   "tape_text": [
+    "45",
+    "7800"
+   ]
+  },
+  {
+   "goal": "Ile to 8% z 1500? Podaj samą liczbę.",
+   "tape": [
+    "8",
+    "1500"
+   ],
+   "answer": 120,
+   "tape_text": [
+    "8",
+    "1500"
+   ]
+  },
+  {
+   "goal": "Ile to 2% z 7400? Podaj samą liczbę.",
+   "tape": [
+    "2",
+    "7400"
+   ],
+   "answer": 148,
+   "tape_text": [
+    "2",
+    "7400"
+   ]
+  },
+  {
+   "goal": "Ile to 21% z 7000? Podaj samą liczbę.",
+   "tape": [
+    "21",
+    "7000"
+   ],
+   "answer": 1470,
+   "tape_text": [
+    "21",
+    "7000"
+   ]
+  },
+  {
+   "goal": "Ile to 14% z 4800? Podaj samą liczbę.",
+   "tape": [
+    "14",
+    "4800"
+   ],
+   "answer": 672,
+   "tape_text": [
+    "14",
+    "4800"
+   ]
+  },
+  {
+   "goal": "Ile to 80% z 500? Podaj samą liczbę.",
+   "tape": [
+    "80",
+    "500"
+   ],
+   "answer": 400,
+   "tape_text": [
+    "80",
+    "500"
+   ]
+  },
+  {
+   "goal": "Ile to 11% z 2800? Podaj samą liczbę.",
+   "tape": [
+    "11",
+    "2800"
+   ],
+   "answer": 308,
+   "tape_text": [
+    "11",
+    "2800"
+   ]
+  },
+  {
+   "goal": "Ile to 80% z 5000? Podaj samą liczbę.",
+   "tape": [
+    "80",
+    "5000"
+   ],
+   "answer": 4000,
+   "tape_text": [
+    "80",
+    "5000"
+   ]
+  },
+  {
+   "goal": "Ile to 21% z 8300? Podaj samą liczbę.",
+   "tape": [
+    "21",
+    "8300"
+   ],
+   "answer": 1743,
+   "tape_text": [
+    "21",
+    "8300"
+   ]
+  },
+  {
+   "goal": "Ile to 34% z 4600? Podaj samą liczbę.",
+   "tape": [
+    "34",
+    "4600"
+   ],
+   "answer": 1564,
+   "tape_text": [
+    "34",
+    "4600"
+   ]
+  },
+  {
+   "goal": "Ile to 79% z 4800? Podaj samą liczbę.",
+   "tape": [
+    "79",
+    "4800"
+   ],
+   "answer": 3792,
+   "tape_text": [
+    "79",
+    "4800"
+   ]
+  },
+  {
+   "goal": "Ile to 62% z 1700? Podaj samą liczbę.",
+   "tape": [
+    "62",
+    "1700"
+   ],
+   "answer": 1054,
+   "tape_text": [
+    "62",
+    "1700"
+   ]
+  },
+  {
+   "goal": "Ile to 16% z 6400? Podaj samą liczbę.",
+   "tape": [
+    "16",
+    "6400"
+   ],
+   "answer": 1024,
+   "tape_text": [
+    "16",
+    "6400"
+   ]
+  },
+  {
+   "goal": "Ile to 61% z 6300? Podaj samą liczbę.",
+   "tape": [
+    "61",
+    "6300"
+   ],
+   "answer": 3843,
+   "tape_text": [
+    "61",
+    "6300"
+   ]
+  },
+  {
+   "goal": "Ile to 63% z 4100? Podaj samą liczbę.",
+   "tape": [
+    "63",
+    "4100"
+   ],
+   "answer": 2583,
+   "tape_text": [
+    "63",
+    "4100"
+   ]
+  },
+  {
+   "goal": "Ile to 12% z 2000? Podaj samą liczbę.",
+   "tape": [
+    "12",
+    "2000"
+   ],
+   "answer": 240,
+   "tape_text": [
+    "12",
+    "2000"
+   ]
+  },
+  {
+   "goal": "Ile to 15% z 4500? Podaj samą liczbę.",
+   "tape": [
+    "15",
+    "4500"
+   ],
+   "answer": 675,
+   "tape_text": [
+    "15",
+    "4500"
+   ]
+  },
+  {
+   "goal": "Ile to 35% z 6300? Podaj samą liczbę.",
+   "tape": [
+    "35",
+    "6300"
+   ],
+   "answer": 2205,
+   "tape_text": [
+    "35",
+    "6300"
+   ]
+  },
+  {
+   "goal": "Ile to 90% z 2200? Podaj samą liczbę.",
+   "tape": [
+    "90",
+    "2200"
+   ],
+   "answer": 1980,
+   "tape_text": [
+    "90",
+    "2200"
+   ]
+  },
+  {
+   "goal": "Ile to 68% z 400? Podaj samą liczbę.",
+   "tape": [
+    "68",
+    "400"
+   ],
+   "answer": 272,
+   "tape_text": [
+    "68",
+    "400"
+   ]
+  },
+  {
+   "goal": "Ile to 28% z 6900? Podaj samą liczbę.",
+   "tape": [
+    "28",
+    "6900"
+   ],
+   "answer": 1932,
+   "tape_text": [
+    "28",
+    "6900"
+   ]
+  },
+  {
+   "goal": "Ile to 48% z 2000? Podaj samą liczbę.",
+   "tape": [
+    "48",
+    "2000"
+   ],
+   "answer": 960,
+   "tape_text": [
+    "48",
+    "2000"
+   ]
+  },
+  {
+   "goal": "Ile to 90% z 7100? Podaj samą liczbę.",
+   "tape": [
+    "90",
+    "7100"
+   ],
+   "answer": 6390,
+   "tape_text": [
+    "90",
+    "7100"
+   ]
+  },
+  {
+   "goal": "Ile to 5% z 6900? Podaj samą liczbę.",
+   "tape": [
+    "5",
+    "6900"
+   ],
+   "answer": 345,
+   "tape_text": [
+    "5",
+    "6900"
+   ]
+  },
+  {
+   "goal": "Ile to 40% z 8400? Podaj samą liczbę.",
+   "tape": [
+    "40",
+    "8400"
+   ],
+   "answer": 3360,
+   "tape_text": [
+    "40",
+    "8400"
+   ]
+  },
+  {
+   "goal": "Ile to 13% z 3500? Podaj samą liczbę.",
+   "tape": [
+    "13",
+    "3500"
+   ],
+   "answer": 455,
+   "tape_text": [
+    "13",
+    "3500"
+   ]
+  },
+  {
+   "goal": "Ile to 68% z 4800? Podaj samą liczbę.",
+   "tape": [
+    "68",
+    "4800"
+   ],
+   "answer": 3264,
+   "tape_text": [
+    "68",
+    "4800"
+   ]
+  },
+  {
+   "goal": "Ile to 23% z 4700? Podaj samą liczbę.",
+   "tape": [
+    "23",
+    "4700"
+   ],
+   "answer": 1081,
+   "tape_text": [
+    "23",
+    "4700"
+   ]
+  },
+  {
+   "goal": "Ile to 30% z 7000? Podaj samą liczbę.",
+   "tape": [
+    "30",
+    "7000"
+   ],
+   "answer": 2100,
+   "tape_text": [
+    "30",
+    "7000"
+   ]
+  },
+  {
+   "goal": "Ile to 71% z 6600? Podaj samą liczbę.",
+   "tape": [
+    "71",
+    "6600"
+   ],
+   "answer": 4686,
+   "tape_text": [
+    "71",
+    "6600"
+   ]
+  },
+  {
+   "goal": "Ile to 44% z 8300? Podaj samą liczbę.",
+   "tape": [
+    "44",
+    "8300"
+   ],
+   "answer": 3652,
+   "tape_text": [
+    "44",
+    "8300"
+   ]
+  },
+  {
+   "goal": "Ile to 30% z 8000? Podaj samą liczbę.",
+   "tape": [
+    "30",
+    "8000"
+   ],
+   "answer": 2400,
+   "tape_text": [
+    "30",
+    "8000"
+   ]
+  },
+  {
+   "goal": "Ile to 26% z 3200? Podaj samą liczbę.",
+   "tape": [
+    "26",
+    "3200"
+   ],
+   "answer": 832,
+   "tape_text": [
+    "26",
+    "3200"
+   ]
+  },
+  {
+   "goal": "Ile to 53% z 3100? Podaj samą liczbę.",
+   "tape": [
+    "53",
+    "3100"
+   ],
+   "answer": 1643,
+   "tape_text": [
+    "53",
+    "3100"
+   ]
+  },
+  {
+   "goal": "Ile to 27% z 6800? Podaj samą liczbę.",
+   "tape": [
+    "27",
+    "6800"
+   ],
+   "answer": 1836,
+   "tape_text": [
+    "27",
+    "6800"
+   ]
+  },
+  {
+   "goal": "Ile to 65% z 4700? Podaj samą liczbę.",
+   "tape": [
+    "65",
+    "4700"
+   ],
+   "answer": 3055,
+   "tape_text": [
+    "65",
+    "4700"
+   ]
+  },
+  {
+   "goal": "Ile to 95% z 500? Podaj samą liczbę.",
+   "tape": [
+    "95",
+    "500"
+   ],
+   "answer": 475,
+   "tape_text": [
+    "95",
+    "500"
+   ]
+  },
+  {
+   "goal": "Ile to 5% z 3700? Podaj samą liczbę.",
+   "tape": [
+    "5",
+    "3700"
+   ],
+   "answer": 185,
+   "tape_text": [
+    "5",
+    "3700"
+   ]
+  },
+  {
+   "goal": "Ile to 62% z 3500? Podaj samą liczbę.",
+   "tape": [
+    "62",
+    "3500"
+   ],
+   "answer": 2170,
+   "tape_text": [
+    "62",
+    "3500"
+   ]
+  },
+  {
+   "goal": "Ile to 26% z 9000? Podaj samą liczbę.",
+   "tape": [
+    "26",
+    "9000"
+   ],
+   "answer": 2340,
+   "tape_text": [
+    "26",
+    "9000"
+   ]
+  },
+  {
+   "goal": "Ile to 79% z 4600? Podaj samą liczbę.",
+   "tape": [
+    "79",
+    "4600"
+   ],
+   "answer": 3634,
+   "tape_text": [
+    "79",
+    "4600"
+   ]
+  },
+  {
+   "goal": "Ile to 59% z 4600? Podaj samą liczbę.",
+   "tape": [
+    "59",
+    "4600"
+   ],
+   "answer": 2714,
+   "tape_text": [
+    "59",
+    "4600"
+   ]
+  },
+  {
+   "goal": "Ile to 48% z 1200? Podaj samą liczbę.",
+   "tape": [
+    "48",
+    "1200"
+   ],
+   "answer": 576,
+   "tape_text": [
+    "48",
+    "1200"
+   ]
+  },
+  {
+   "goal": "Ile to 30% z 1500? Podaj samą liczbę.",
+   "tape": [
+    "30",
+    "1500"
+   ],
+   "answer": 450,
+   "tape_text": [
+    "30",
+    "1500"
+   ]
+  },
+  {
+   "goal": "Ile to 31% z 6200? Podaj samą liczbę.",
+   "tape": [
+    "31",
+    "6200"
+   ],
+   "answer": 1922,
+   "tape_text": [
+    "31",
+    "6200"
+   ]
+  },
+  {
+   "goal": "Ile to 27% z 4500? Podaj samą liczbę.",
+   "tape": [
+    "27",
+    "4500"
+   ],
+   "answer": 1215,
+   "tape_text": [
+    "27",
+    "4500"
+   ]
+  },
+  {
+   "goal": "Ile to 28% z 6300? Podaj samą liczbę.",
+   "tape": [
+    "28",
+    "6300"
+   ],
+   "answer": 1764,
+   "tape_text": [
+    "28",
+    "6300"
+   ]
+  },
+  {
+   "goal": "Ile to 81% z 8000? Podaj samą liczbę.",
+   "tape": [
+    "81",
+    "8000"
+   ],
+   "answer": 6480,
+   "tape_text": [
+    "81",
+    "8000"
+   ]
+  },
+  {
+   "goal": "Ile to 2% z 6300? Podaj samą liczbę.",
+   "tape": [
+    "2",
+    "6300"
+   ],
+   "answer": 126,
+   "tape_text": [
+    "2",
+    "6300"
+   ]
+  }
+ ]
+}

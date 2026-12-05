@@ -1,0 +1,294 @@
+{
+ "model": "Slayer1B 1.10 Instruct · cpu · float32",
+ "params": 1073912851,
+ "rows": [
+  {
+   "type": "result",
+   "id": "pct",
+   "title": "Procent",
+   "passed": true,
+   "reason": "oczekiwane 441",
+   "steps": 2,
+   "calls": 1,
+   "attempts": 1,
+   "decision_ok": true,
+   "guards": [],
+   "answer": "18% z 2450 to 441.",
+   "secs": 682.0,
+   "goal": "Ile to 18% z 2450? Podaj samą liczbę.",
+   "needs_tool": true,
+   "gen_tokens": 48,
+   "transcript": [
+    {
+     "text": "<tool_call>\n{\"name\": \"calc\", \"arguments\": {\"expression\": \"18/100*2450\"}}\n</tool_call>"
+    },
+    {
+     "name": "calc",
+     "args": {
+      "expression": "18/100*2450"
+     },
+     "ok": true,
+     "result": {
+      "expression": "18/100*2450",
+      "result": "441"
+     }
+    },
+    {
+     "text": "18% z 2450 to 441."
+    }
+   ]
+  },
+  {
+   "type": "result",
+   "id": "eur",
+   "title": "EUR → PLN",
+   "passed": false,
+   "reason": "40 × 4,28 = 171,20 zł",
+   "steps": 2,
+   "calls": 1,
+   "attempts": 1,
+   "decision_ok": true,
+   "guards": [],
+   "answer": "40 EUR to 4,28 zł (kurs NBP z 12.12.2026).",
+   "secs": 753.2,
+   "goal": "Ile złotych to 40 EUR? Kurs weź z narzędzia, nie z pamięci.",
+   "needs_tool": true,
+   "gen_tokens": 54,
+   "transcript": [
+    {
+     "text": "<tool_call>\n{\"name\": \"fx\", \"arguments\": {\"currency\": \"EUR\"}}\n</tool_call>"
+    },
+    {
+     "name": "fx",
+     "args": {
+      "currency": "EUR"
+     },
+     "ok": true,
+     "result": {
+      "currency": "EUR",
+      "rate_pln": "4.28",
+      "table": "NBP 2026-12-01"
+     }
+    },
+    {
+     "text": "40 EUR to 4,28 zł (kurs NBP z 12.12.2026)."
+    }
+   ]
+  },
+  {
+   "type": "result",
+   "id": "multi",
+   "title": "Trzy sztuki",
+   "passed": false,
+   "reason": "3 × 47 EUR × 4,28 = 603,48 zł",
+   "steps": 3,
+   "calls": 2,
+   "attempts": 2,
+   "decision_ok": true,
+   "guards": [],
+   "answer": "3 sztuki po 47 EUR to **201,16 zł** (kurs NBP z 2026-12-01: 4,28 PLN/EUR).",
+   "secs": 1030.1,
+   "goal": "Kupuję 3 sztuki po 47 EUR. Ile to razem w złotych?",
+   "needs_tool": true,
+   "gen_tokens": 106,
+   "transcript": [
+    {
+     "text": "<tool_call>\n{\"name\": \"fx\", \"arguments\": {\"currency\": \"EUR\"}}\n</tool_call>"
+    },
+    {
+     "name": "fx",
+     "args": {
+      "currency": "EUR"
+     },
+     "ok": true,
+     "result": {
+      "currency": "EUR",
+      "rate_pln": "4.28",
+      "table": "NBP 2026-12-01"
+     }
+    },
+    {
+     "text": "<tool_call>\n{\"name\": \"calc\", \"arguments\": {\"expression\": \"47*4.28\"}}\n</tool_call>"
+    },
+    {
+     "name": "calc",
+     "args": {
+      "expression": "47*4.28"
+     },
+     "ok": true,
+     "result": {
+      "expression": "47*4.28",
+      "result": "201.16"
+     }
+    },
+    {
+     "text": "3 sztuki po 47 EUR to **201,16 zł** (kurs NBP z 2026-12-01: 4,28 PLN/EUR)."
+    }
+   ]
+  },
+  {
+   "type": "result",
+   "id": "shops",
+   "title": "Który sklep",
+   "passed": false,
+   "reason": "A tańszy o 12,08 zł",
+   "steps": 4,
+   "calls": 4,
+   "attempts": 4,
+   "decision_ok": true,
+   "guards": [],
+   "answer": "<tool_call>\n{\"name\": \"calc\", \"arguments\": {\"expression\": \"249 * 4.28 / 61 - 61 * 100\"}}\n</tool_call>",
+   "secs": 242.2,
+   "goal": "Sklep A: 249 zł. Sklep B: 61 EUR. Który taniej i o ile złotych?",
+   "needs_tool": true,
+   "gen_tokens": 164,
+   "transcript": [
+    {
+     "text": "<tool_call>\n{\"name\": \"fx\", \"arguments\": {\"currency\": \"EUR\"}}\n</tool_call>"
+    },
+    {
+     "name": "fx",
+     "args": {
+      "currency": "EUR"
+     },
+     "ok": true,
+     "result": {
+      "currency": "EUR",
+      "rate_pln": "4.28",
+      "table": "NBP 2026-12-01"
+     }
+    },
+    {
+     "text": "<tool_call>\n{\"name\": \"calc\", \"arguments\": {\"expression\": \"249 * 4.28 / 61\"}}\n</tool_call>"
+    },
+    {
+     "name": "calc",
+     "args": {
+      "expression": "249 * 4.28 / 61"
+     },
+     "ok": true,
+     "result": {
+      "expression": "249 * 4.28 / 61",
+      "result": "17.47082"
+     }
+    },
+    {
+     "text": "<tool_call>\n{\"name\": \"calc\", \"arguments\": {\"expression\": \"249 * 4.28 / 61 - 61\"}}\n</tool_call>"
+    },
+    {
+     "name": "calc",
+     "args": {
+      "expression": "249 * 4.28 / 61 - 61"
+     },
+     "ok": true,
+     "result": {
+      "expression": "249 * 4.28 / 61 - 61",
+      "result": "-43.52918"
+     }
+    },
+    {
+     "text": "<tool_call>\n{\"name\": \"calc\", \"arguments\": {\"expression\": \"249 * 4.28 / 61 - 61 * 100\"}}\n</tool_call>"
+    },
+    {
+     "name": "calc",
+     "args": {
+      "expression": "249 * 4.28 / 61 - 61 * 100"
+     },
+     "ok": true,
+     "result": {
+      "expression": "249 * 4.28 / 61 - 61 * 100",
+      "result": "-6082.52918"
+     }
+    }
+   ]
+  },
+  {
+   "type": "result",
+   "id": "price",
+   "title": "Kwota, nie kurs",
+   "passed": true,
+   "reason": "kwota 171,20 zł, nie sam kurs",
+   "steps": 3,
+   "calls": 2,
+   "attempts": 2,
+   "decision_ok": true,
+   "guards": [],
+   "answer": "40 EUR to 4,28 zł (kurs NBP z 2026-12-01: 4,28). Kwota końcowa wynosi 171,20 zł.",
+   "secs": 104.1,
+   "goal": "Ile zapłacę w złotych za 40 EUR? Podaj kwotę końcową, nie kurs.",
+   "needs_tool": true,
+   "gen_tokens": 108,
+   "transcript": [
+    {
+     "text": "<tool_call>\n{\"name\": \"fx\", \"arguments\": {\"currency\": \"EUR\"}}\n</tool_call>"
+    },
+    {
+     "name": "fx",
+     "args": {
+      "currency": "EUR"
+     },
+     "ok": true,
+     "result": {
+      "currency": "EUR",
+      "rate_pln": "4.28",
+      "table": "NBP 2026-12-01"
+     }
+    },
+    {
+     "text": "<tool_call>\n{\"name\": \"calc\", \"arguments\": {\"expression\": \"40 * 4.28\"}}\n</tool_call>"
+    },
+    {
+     "name": "calc",
+     "args": {
+      "expression": "40 * 4.28"
+     },
+     "ok": true,
+     "result": {
+      "expression": "40 * 4.28",
+      "result": "171.2"
+     }
+    },
+    {
+     "text": "40 EUR to 4,28 zł (kurs NBP z 2026-12-01: 4,28). Kwota końcowa wynosi 171,20 zł."
+    }
+   ]
+  },
+  {
+   "type": "result",
+   "id": "chf",
+   "title": "Kurs CHF",
+   "passed": true,
+   "reason": "CHF = 4,35 zł (tabela)",
+   "steps": 2,
+   "calls": 1,
+   "attempts": 1,
+   "decision_ok": true,
+   "guards": [],
+   "answer": "Kurs franka szwajcarskiego (CHF) z NBP to 4,35 PLN za 1 CHF.",
+   "secs": 49.9,
+   "goal": "Jaki jest kurs franka szwajcarskiego?",
+   "needs_tool": true,
+   "gen_tokens": 59,
+   "transcript": [
+    {
+     "text": "<tool_call>\n{\"name\": \"fx\", \"arguments\": {\"currency\": \"CHF\"}}\n</tool_call>"
+    },
+    {
+     "name": "fx",
+     "args": {
+      "currency": "CHF"
+     },
+     "ok": true,
+     "result": {
+      "currency": "CHF",
+      "rate_pln": "4.35",
+      "table": "NBP 2026-12-01"
+     }
+    },
+    {
+     "text": "Kurs franka szwajcarskiego (CHF) z NBP to 4,35 PLN za 1 CHF."
+    }
+   ]
+  }
+ ]
+}

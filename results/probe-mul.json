@@ -1,0 +1,1811 @@
+{
+ "family": "mul",
+ "n": 150,
+ "holdout": 50,
+ "tape_exact": 1.0,
+ "control_tape_exact": 0.0,
+ "baseline_n": 0,
+ "baseline_exact": null,
+ "items": [
+  {
+   "goal": "Ile to 53 razy 31? Podaj samą liczbę.",
+   "tape": [
+    "53",
+    "31"
+   ],
+   "answer": 1643,
+   "tape_text": [
+    "53",
+    "31"
+   ]
+  },
+  {
+   "goal": "Ile to 62 razy 95? Podaj samą liczbę.",
+   "tape": [
+    "62",
+    "95"
+   ],
+   "answer": 5890,
+   "tape_text": [
+    "62",
+    "95"
+   ]
+  },
+  {
+   "goal": "Ile to 18 razy 21? Podaj samą liczbę.",
+   "tape": [
+    "18",
+    "21"
+   ],
+   "answer": 378,
+   "tape_text": [
+    "18",
+    "21"
+   ]
+  },
+  {
+   "goal": "Ile to 80 razy 24? Podaj samą liczbę.",
+   "tape": [
+    "80",
+    "24"
+   ],
+   "answer": 1920,
+   "tape_text": [
+    "80",
+    "24"
+   ]
+  },
+  {
+   "goal": "Ile to 58 razy 86? Podaj samą liczbę.",
+   "tape": [
+    "58",
+    "86"
+   ],
+   "answer": 4988,
+   "tape_text": [
+    "58",
+    "86"
+   ]
+  },
+  {
+   "goal": "Ile to 19 razy 76? Podaj samą liczbę.",
+   "tape": [
+    "19",
+    "76"
+   ],
+   "answer": 1444,
+   "tape_text": [
+    "19",
+    "76"
+   ]
+  },
+  {
+   "goal": "Ile to 39 razy 16? Podaj samą liczbę.",
+   "tape": [
+    "39",
+    "16"
+   ],
+   "answer": 624,
+   "tape_text": [
+    "39",
+    "16"
+   ]
+  },
+  {
+   "goal": "Ile to 23 razy 67? Podaj samą liczbę.",
+   "tape": [
+    "23",
+    "67"
+   ],
+   "answer": 1541,
+   "tape_text": [
+    "23",
+    "67"
+   ]
+  },
+  {
+   "goal": "Ile to 65 razy 20? Podaj samą liczbę.",
+   "tape": [
+    "65",
+    "20"
+   ],
+   "answer": 1300,
+   "tape_text": [
+    "65",
+    "20"
+   ]
+  },
+  {
+   "goal": "Ile to 42 razy 23? Podaj samą liczbę.",
+   "tape": [
+    "42",
+    "23"
+   ],
+   "answer": 966,
+   "tape_text": [
+    "42",
+    "23"
+   ]
+  },
+  {
+   "goal": "Ile to 82 razy 66? Podaj samą liczbę.",
+   "tape": [
+    "82",
+    "66"
+   ],
+   "answer": 5412,
+   "tape_text": [
+    "82",
+    "66"
+   ]
+  },
+  {
+   "goal": "Ile to 19 razy 84? Podaj samą liczbę.",
+   "tape": [
+    "19",
+    "84"
+   ],
+   "answer": 1596,
+   "tape_text": [
+    "19",
+    "84"
+   ]
+  },
+  {
+   "goal": "Ile to 27 razy 40? Podaj samą liczbę.",
+   "tape": [
+    "27",
+    "40"
+   ],
+   "answer": 1080,
+   "tape_text": [
+    "27",
+    "40"
+   ]
+  },
+  {
+   "goal": "Ile to 92 razy 92? Podaj samą liczbę.",
+   "tape": [
+    "92",
+    "92"
+   ],
+   "answer": 8464,
+   "tape_text": [
+    "92",
+    "92"
+   ]
+  },
+  {
+   "goal": "Ile to 86 razy 19? Podaj samą liczbę.",
+   "tape": [
+    "86",
+    "19"
+   ],
+   "answer": 1634,
+   "tape_text": [
+    "86",
+    "19"
+   ]
+  },
+  {
+   "goal": "Ile to 85 razy 86? Podaj samą liczbę.",
+   "tape": [
+    "85",
+    "86"
+   ],
+   "answer": 7310,
+   "tape_text": [
+    "85",
+    "86"
+   ]
+  },
+  {
+   "goal": "Ile to 62 razy 18? Podaj samą liczbę.",
+   "tape": [
+    "62",
+    "18"
+   ],
+   "answer": 1116,
+   "tape_text": [
+    "62",
+    "18"
+   ]
+  },
+  {
+   "goal": "Ile to 40 razy 17? Podaj samą liczbę.",
+   "tape": [
+    "40",
+    "17"
+   ],
+   "answer": 680,
+   "tape_text": [
+    "40",
+    "17"
+   ]
+  },
+  {
+   "goal": "Ile to 83 razy 29? Podaj samą liczbę.",
+   "tape": [
+    "83",
+    "29"
+   ],
+   "answer": 2407,
+   "tape_text": [
+    "83",
+    "29"
+   ]
+  },
+  {
+   "goal": "Ile to 49 razy 65? Podaj samą liczbę.",
+   "tape": [
+    "49",
+    "65"
+   ],
+   "answer": 3185,
+   "tape_text": [
+    "49",
+    "65"
+   ]
+  },
+  {
+   "goal": "Ile to 30 razy 81? Podaj samą liczbę.",
+   "tape": [
+    "30",
+    "81"
+   ],
+   "answer": 2430,
+   "tape_text": [
+    "30",
+    "81"
+   ]
+  },
+  {
+   "goal": "Ile to 27 razy 85? Podaj samą liczbę.",
+   "tape": [
+    "27",
+    "85"
+   ],
+   "answer": 2295,
+   "tape_text": [
+    "27",
+    "85"
+   ]
+  },
+  {
+   "goal": "Ile to 51 razy 83? Podaj samą liczbę.",
+   "tape": [
+    "51",
+    "83"
+   ],
+   "answer": 4233,
+   "tape_text": [
+    "51",
+    "83"
+   ]
+  },
+  {
+   "goal": "Ile to 99 razy 35? Podaj samą liczbę.",
+   "tape": [
+    "99",
+    "35"
+   ],
+   "answer": 3465,
+   "tape_text": [
+    "99",
+    "35"
+   ]
+  },
+  {
+   "goal": "Ile to 25 razy 86? Podaj samą liczbę.",
+   "tape": [
+    "25",
+    "86"
+   ],
+   "answer": 2150,
+   "tape_text": [
+    "25",
+    "86"
+   ]
+  },
+  {
+   "goal": "Ile to 85 razy 93? Podaj samą liczbę.",
+   "tape": [
+    "85",
+    "93"
+   ],
+   "answer": 7905,
+   "tape_text": [
+    "85",
+    "93"
+   ]
+  },
+  {
+   "goal": "Ile to 36 razy 59? Podaj samą liczbę.",
+   "tape": [
+    "36",
+    "59"
+   ],
+   "answer": 2124,
+   "tape_text": [
+    "36",
+    "59"
+   ]
+  },
+  {
+   "goal": "Ile to 24 razy 82? Podaj samą liczbę.",
+   "tape": [
+    "24",
+    "82"
+   ],
+   "answer": 1968,
+   "tape_text": [
+    "24",
+    "82"
+   ]
+  },
+  {
+   "goal": "Ile to 20 razy 84? Podaj samą liczbę.",
+   "tape": [
+    "20",
+    "84"
+   ],
+   "answer": 1680,
+   "tape_text": [
+    "20",
+    "84"
+   ]
+  },
+  {
+   "goal": "Ile to 19 razy 91? Podaj samą liczbę.",
+   "tape": [
+    "19",
+    "91"
+   ],
+   "answer": 1729,
+   "tape_text": [
+    "19",
+    "91"
+   ]
+  },
+  {
+   "goal": "Ile to 38 razy 75? Podaj samą liczbę.",
+   "tape": [
+    "38",
+    "75"
+   ],
+   "answer": 2850,
+   "tape_text": [
+    "38",
+    "75"
+   ]
+  },
+  {
+   "goal": "Ile to 99 razy 80? Podaj samą liczbę.",
+   "tape": [
+    "99",
+    "80"
+   ],
+   "answer": 7920,
+   "tape_text": [
+    "99",
+    "80"
+   ]
+  },
+  {
+   "goal": "Ile to 66 razy 52? Podaj samą liczbę.",
+   "tape": [
+    "66",
+    "52"
+   ],
+   "answer": 3432,
+   "tape_text": [
+    "66",
+    "52"
+   ]
+  },
+  {
+   "goal": "Ile to 71 razy 86? Podaj samą liczbę.",
+   "tape": [
+    "71",
+    "86"
+   ],
+   "answer": 6106,
+   "tape_text": [
+    "71",
+    "86"
+   ]
+  },
+  {
+   "goal": "Ile to 70 razy 58? Podaj samą liczbę.",
+   "tape": [
+    "70",
+    "58"
+   ],
+   "answer": 4060,
+   "tape_text": [
+    "70",
+    "58"
+   ]
+  },
+  {
+   "goal": "Ile to 50 razy 43? Podaj samą liczbę.",
+   "tape": [
+    "50",
+    "43"
+   ],
+   "answer": 2150,
+   "tape_text": [
+    "50",
+    "43"
+   ]
+  },
+  {
+   "goal": "Ile to 35 razy 43? Podaj samą liczbę.",
+   "tape": [
+    "35",
+    "43"
+   ],
+   "answer": 1505,
+   "tape_text": [
+    "35",
+    "43"
+   ]
+  },
+  {
+   "goal": "Ile to 22 razy 85? Podaj samą liczbę.",
+   "tape": [
+    "22",
+    "85"
+   ],
+   "answer": 1870,
+   "tape_text": [
+    "22",
+    "85"
+   ]
+  },
+  {
+   "goal": "Ile to 50 razy 79? Podaj samą liczbę.",
+   "tape": [
+    "50",
+    "79"
+   ],
+   "answer": 3950,
+   "tape_text": [
+    "50",
+    "79"
+   ]
+  },
+  {
+   "goal": "Ile to 75 razy 55? Podaj samą liczbę.",
+   "tape": [
+    "75",
+    "55"
+   ],
+   "answer": 4125,
+   "tape_text": [
+    "75",
+    "55"
+   ]
+  },
+  {
+   "goal": "Ile to 69 razy 48? Podaj samą liczbę.",
+   "tape": [
+    "69",
+    "48"
+   ],
+   "answer": 3312,
+   "tape_text": [
+    "69",
+    "48"
+   ]
+  },
+  {
+   "goal": "Ile to 89 razy 21? Podaj samą liczbę.",
+   "tape": [
+    "89",
+    "21"
+   ],
+   "answer": 1869,
+   "tape_text": [
+    "89",
+    "21"
+   ]
+  },
+  {
+   "goal": "Ile to 27 razy 77? Podaj samą liczbę.",
+   "tape": [
+    "27",
+    "77"
+   ],
+   "answer": 2079,
+   "tape_text": [
+    "27",
+    "77"
+   ]
+  },
+  {
+   "goal": "Ile to 65 razy 33? Podaj samą liczbę.",
+   "tape": [
+    "65",
+    "33"
+   ],
+   "answer": 2145,
+   "tape_text": [
+    "65",
+    "33"
+   ]
+  },
+  {
+   "goal": "Ile to 55 razy 31? Podaj samą liczbę.",
+   "tape": [
+    "55",
+    "31"
+   ],
+   "answer": 1705,
+   "tape_text": [
+    "55",
+    "31"
+   ]
+  },
+  {
+   "goal": "Ile to 74 razy 65? Podaj samą liczbę.",
+   "tape": [
+    "74",
+    "65"
+   ],
+   "answer": 4810,
+   "tape_text": [
+    "74",
+    "65"
+   ]
+  },
+  {
+   "goal": "Ile to 17 razy 97? Podaj samą liczbę.",
+   "tape": [
+    "17",
+    "97"
+   ],
+   "answer": 1649,
+   "tape_text": [
+    "17",
+    "97"
+   ]
+  },
+  {
+   "goal": "Ile to 21 razy 83? Podaj samą liczbę.",
+   "tape": [
+    "21",
+    "83"
+   ],
+   "answer": 1743,
+   "tape_text": [
+    "21",
+    "83"
+   ]
+  },
+  {
+   "goal": "Ile to 85 razy 52? Podaj samą liczbę.",
+   "tape": [
+    "85",
+    "52"
+   ],
+   "answer": 4420,
+   "tape_text": [
+    "85",
+    "52"
+   ]
+  },
+  {
+   "goal": "Ile to 55 razy 56? Podaj samą liczbę.",
+   "tape": [
+    "55",
+    "56"
+   ],
+   "answer": 3080,
+   "tape_text": [
+    "55",
+    "56"
+   ]
+  },
+  {
+   "goal": "Ile to 88 razy 75? Podaj samą liczbę.",
+   "tape": [
+    "88",
+    "75"
+   ],
+   "answer": 6600,
+   "tape_text": [
+    "88",
+    "75"
+   ]
+  },
+  {
+   "goal": "Ile to 86 razy 70? Podaj samą liczbę.",
+   "tape": [
+    "86",
+    "70"
+   ],
+   "answer": 6020,
+   "tape_text": [
+    "86",
+    "70"
+   ]
+  },
+  {
+   "goal": "Ile to 20 razy 23? Podaj samą liczbę.",
+   "tape": [
+    "20",
+    "23"
+   ],
+   "answer": 460,
+   "tape_text": [
+    "20",
+    "23"
+   ]
+  },
+  {
+   "goal": "Ile to 46 razy 72? Podaj samą liczbę.",
+   "tape": [
+    "46",
+    "72"
+   ],
+   "answer": 3312,
+   "tape_text": [
+    "46",
+    "72"
+   ]
+  },
+  {
+   "goal": "Ile to 97 razy 20? Podaj samą liczbę.",
+   "tape": [
+    "97",
+    "20"
+   ],
+   "answer": 1940,
+   "tape_text": [
+    "97",
+    "20"
+   ]
+  },
+  {
+   "goal": "Ile to 19 razy 51? Podaj samą liczbę.",
+   "tape": [
+    "19",
+    "51"
+   ],
+   "answer": 969,
+   "tape_text": [
+    "19",
+    "51"
+   ]
+  },
+  {
+   "goal": "Ile to 94 razy 85? Podaj samą liczbę.",
+   "tape": [
+    "94",
+    "85"
+   ],
+   "answer": 7990,
+   "tape_text": [
+    "94",
+    "85"
+   ]
+  },
+  {
+   "goal": "Ile to 99 razy 69? Podaj samą liczbę.",
+   "tape": [
+    "99",
+    "69"
+   ],
+   "answer": 6831,
+   "tape_text": [
+    "99",
+    "69"
+   ]
+  },
+  {
+   "goal": "Ile to 48 razy 61? Podaj samą liczbę.",
+   "tape": [
+    "48",
+    "61"
+   ],
+   "answer": 2928,
+   "tape_text": [
+    "48",
+    "61"
+   ]
+  },
+  {
+   "goal": "Ile to 97 razy 56? Podaj samą liczbę.",
+   "tape": [
+    "97",
+    "56"
+   ],
+   "answer": 5432,
+   "tape_text": [
+    "97",
+    "56"
+   ]
+  },
+  {
+   "goal": "Ile to 14 razy 71? Podaj samą liczbę.",
+   "tape": [
+    "14",
+    "71"
+   ],
+   "answer": 994,
+   "tape_text": [
+    "14",
+    "71"
+   ]
+  },
+  {
+   "goal": "Ile to 57 razy 33? Podaj samą liczbę.",
+   "tape": [
+    "57",
+    "33"
+   ],
+   "answer": 1881,
+   "tape_text": [
+    "57",
+    "33"
+   ]
+  },
+  {
+   "goal": "Ile to 90 razy 26? Podaj samą liczbę.",
+   "tape": [
+    "90",
+    "26"
+   ],
+   "answer": 2340,
+   "tape_text": [
+    "90",
+    "26"
+   ]
+  },
+  {
+   "goal": "Ile to 75 razy 19? Podaj samą liczbę.",
+   "tape": [
+    "75",
+    "19"
+   ],
+   "answer": 1425,
+   "tape_text": [
+    "75",
+    "19"
+   ]
+  },
+  {
+   "goal": "Ile to 39 razy 48? Podaj samą liczbę.",
+   "tape": [
+    "39",
+    "48"
+   ],
+   "answer": 1872,
+   "tape_text": [
+    "39",
+    "48"
+   ]
+  },
+  {
+   "goal": "Ile to 28 razy 43? Podaj samą liczbę.",
+   "tape": [
+    "28",
+    "43"
+   ],
+   "answer": 1204,
+   "tape_text": [
+    "28",
+    "43"
+   ]
+  },
+  {
+   "goal": "Ile to 62 razy 62? Podaj samą liczbę.",
+   "tape": [
+    "62",
+    "62"
+   ],
+   "answer": 3844,
+   "tape_text": [
+    "62",
+    "62"
+   ]
+  },
+  {
+   "goal": "Ile to 75 razy 22? Podaj samą liczbę.",
+   "tape": [
+    "75",
+    "22"
+   ],
+   "answer": 1650,
+   "tape_text": [
+    "75",
+    "22"
+   ]
+  },
+  {
+   "goal": "Ile to 33 razy 69? Podaj samą liczbę.",
+   "tape": [
+    "33",
+    "69"
+   ],
+   "answer": 2277,
+   "tape_text": [
+    "33",
+    "69"
+   ]
+  },
+  {
+   "goal": "Ile to 63 razy 82? Podaj samą liczbę.",
+   "tape": [
+    "63",
+    "82"
+   ],
+   "answer": 5166,
+   "tape_text": [
+    "63",
+    "82"
+   ]
+  },
+  {
+   "goal": "Ile to 47 razy 29? Podaj samą liczbę.",
+   "tape": [
+    "47",
+    "29"
+   ],
+   "answer": 1363,
+   "tape_text": [
+    "47",
+    "29"
+   ]
+  },
+  {
+   "goal": "Ile to 67 razy 82? Podaj samą liczbę.",
+   "tape": [
+    "67",
+    "82"
+   ],
+   "answer": 5494,
+   "tape_text": [
+    "67",
+    "82"
+   ]
+  },
+  {
+   "goal": "Ile to 47 razy 65? Podaj samą liczbę.",
+   "tape": [
+    "47",
+    "65"
+   ],
+   "answer": 3055,
+   "tape_text": [
+    "47",
+    "65"
+   ]
+  },
+  {
+   "goal": "Ile to 57 razy 99? Podaj samą liczbę.",
+   "tape": [
+    "57",
+    "99"
+   ],
+   "answer": 5643,
+   "tape_text": [
+    "57",
+    "99"
+   ]
+  },
+  {
+   "goal": "Ile to 60 razy 41? Podaj samą liczbę.",
+   "tape": [
+    "60",
+    "41"
+   ],
+   "answer": 2460,
+   "tape_text": [
+    "60",
+    "41"
+   ]
+  },
+  {
+   "goal": "Ile to 31 razy 22? Podaj samą liczbę.",
+   "tape": [
+    "31",
+    "22"
+   ],
+   "answer": 682,
+   "tape_text": [
+    "31",
+    "22"
+   ]
+  },
+  {
+   "goal": "Ile to 34 razy 31? Podaj samą liczbę.",
+   "tape": [
+    "34",
+    "31"
+   ],
+   "answer": 1054,
+   "tape_text": [
+    "34",
+    "31"
+   ]
+  },
+  {
+   "goal": "Ile to 41 razy 96? Podaj samą liczbę.",
+   "tape": [
+    "41",
+    "96"
+   ],
+   "answer": 3936,
+   "tape_text": [
+    "41",
+    "96"
+   ]
+  },
+  {
+   "goal": "Ile to 41 razy 13? Podaj samą liczbę.",
+   "tape": [
+    "41",
+    "13"
+   ],
+   "answer": 533,
+   "tape_text": [
+    "41",
+    "13"
+   ]
+  },
+  {
+   "goal": "Ile to 74 razy 87? Podaj samą liczbę.",
+   "tape": [
+    "74",
+    "87"
+   ],
+   "answer": 6438,
+   "tape_text": [
+    "74",
+    "87"
+   ]
+  },
+  {
+   "goal": "Ile to 35 razy 45? Podaj samą liczbę.",
+   "tape": [
+    "35",
+    "45"
+   ],
+   "answer": 1575,
+   "tape_text": [
+    "35",
+    "45"
+   ]
+  },
+  {
+   "goal": "Ile to 48 razy 12? Podaj samą liczbę.",
+   "tape": [
+    "48",
+    "12"
+   ],
+   "answer": 576,
+   "tape_text": [
+    "48",
+    "12"
+   ]
+  },
+  {
+   "goal": "Ile to 30 razy 65? Podaj samą liczbę.",
+   "tape": [
+    "30",
+    "65"
+   ],
+   "answer": 1950,
+   "tape_text": [
+    "30",
+    "65"
+   ]
+  },
+  {
+   "goal": "Ile to 80 razy 59? Podaj samą liczbę.",
+   "tape": [
+    "80",
+    "59"
+   ],
+   "answer": 4720,
+   "tape_text": [
+    "80",
+    "59"
+   ]
+  },
+  {
+   "goal": "Ile to 90 razy 84? Podaj samą liczbę.",
+   "tape": [
+    "90",
+    "84"
+   ],
+   "answer": 7560,
+   "tape_text": [
+    "90",
+    "84"
+   ]
+  },
+  {
+   "goal": "Ile to 52 razy 28? Podaj samą liczbę.",
+   "tape": [
+    "52",
+    "28"
+   ],
+   "answer": 1456,
+   "tape_text": [
+    "52",
+    "28"
+   ]
+  },
+  {
+   "goal": "Ile to 77 razy 91? Podaj samą liczbę.",
+   "tape": [
+    "77",
+    "91"
+   ],
+   "answer": 7007,
+   "tape_text": [
+    "77",
+    "91"
+   ]
+  },
+  {
+   "goal": "Ile to 95 razy 98? Podaj samą liczbę.",
+   "tape": [
+    "95",
+    "98"
+   ],
+   "answer": 9310,
+   "tape_text": [
+    "95",
+    "98"
+   ]
+  },
+  {
+   "goal": "Ile to 18 razy 70? Podaj samą liczbę.",
+   "tape": [
+    "18",
+    "70"
+   ],
+   "answer": 1260,
+   "tape_text": [
+    "18",
+    "70"
+   ]
+  },
+  {
+   "goal": "Ile to 99 razy 83? Podaj samą liczbę.",
+   "tape": [
+    "99",
+    "83"
+   ],
+   "answer": 8217,
+   "tape_text": [
+    "99",
+    "83"
+   ]
+  },
+  {
+   "goal": "Ile to 62 razy 62? Podaj samą liczbę.",
+   "tape": [
+    "62",
+    "62"
+   ],
+   "answer": 3844,
+   "tape_text": [
+    "62",
+    "62"
+   ]
+  },
+  {
+   "goal": "Ile to 63 razy 62? Podaj samą liczbę.",
+   "tape": [
+    "63",
+    "62"
+   ],
+   "answer": 3906,
+   "tape_text": [
+    "63",
+    "62"
+   ]
+  },
+  {
+   "goal": "Ile to 25 razy 73? Podaj samą liczbę.",
+   "tape": [
+    "25",
+    "73"
+   ],
+   "answer": 1825,
+   "tape_text": [
+    "25",
+    "73"
+   ]
+  },
+  {
+   "goal": "Ile to 93 razy 63? Podaj samą liczbę.",
+   "tape": [
+    "93",
+    "63"
+   ],
+   "answer": 5859,
+   "tape_text": [
+    "93",
+    "63"
+   ]
+  },
+  {
+   "goal": "Ile to 19 razy 36? Podaj samą liczbę.",
+   "tape": [
+    "19",
+    "36"
+   ],
+   "answer": 684,
+   "tape_text": [
+    "19",
+    "36"
+   ]
+  },
+  {
+   "goal": "Ile to 20 razy 38? Podaj samą liczbę.",
+   "tape": [
+    "20",
+    "38"
+   ],
+   "answer": 760,
+   "tape_text": [
+    "20",
+    "38"
+   ]
+  },
+  {
+   "goal": "Ile to 68 razy 32? Podaj samą liczbę.",
+   "tape": [
+    "68",
+    "32"
+   ],
+   "answer": 2176,
+   "tape_text": [
+    "68",
+    "32"
+   ]
+  },
+  {
+   "goal": "Ile to 26 razy 55? Podaj samą liczbę.",
+   "tape": [
+    "26",
+    "55"
+   ],
+   "answer": 1430,
+   "tape_text": [
+    "26",
+    "55"
+   ]
+  },
+  {
+   "goal": "Ile to 88 razy 18? Podaj samą liczbę.",
+   "tape": [
+    "88",
+    "18"
+   ],
+   "answer": 1584,
+   "tape_text": [
+    "88",
+    "18"
+   ]
+  },
+  {
+   "goal": "Ile to 25 razy 12? Podaj samą liczbę.",
+   "tape": [
+    "25",
+    "12"
+   ],
+   "answer": 300,
+   "tape_text": [
+    "25",
+    "12"
+   ]
+  },
+  {
+   "goal": "Ile to 84 razy 31? Podaj samą liczbę.",
+   "tape": [
+    "84",
+    "31"
+   ],
+   "answer": 2604,
+   "tape_text": [
+    "84",
+    "31"
+   ]
+  },
+  {
+   "goal": "Ile to 80 razy 24? Podaj samą liczbę.",
+   "tape": [
+    "80",
+    "24"
+   ],
+   "answer": 1920,
+   "tape_text": [
+    "80",
+    "24"
+   ]
+  },
+  {
+   "goal": "Ile to 58 razy 90? Podaj samą liczbę.",
+   "tape": [
+    "58",
+    "90"
+   ],
+   "answer": 5220,
+   "tape_text": [
+    "58",
+    "90"
+   ]
+  },
+  {
+   "goal": "Ile to 15 razy 21? Podaj samą liczbę.",
+   "tape": [
+    "15",
+    "21"
+   ],
+   "answer": 315,
+   "tape_text": [
+    "15",
+    "21"
+   ]
+  },
+  {
+   "goal": "Ile to 38 razy 90? Podaj samą liczbę.",
+   "tape": [
+    "38",
+    "90"
+   ],
+   "answer": 3420,
+   "tape_text": [
+    "38",
+    "90"
+   ]
+  },
+  {
+   "goal": "Ile to 60 razy 31? Podaj samą liczbę.",
+   "tape": [
+    "60",
+    "31"
+   ],
+   "answer": 1860,
+   "tape_text": [
+    "60",
+    "31"
+   ]
+  },
+  {
+   "goal": "Ile to 93 razy 44? Podaj samą liczbę.",
+   "tape": [
+    "93",
+    "44"
+   ],
+   "answer": 4092,
+   "tape_text": [
+    "93",
+    "44"
+   ]
+  },
+  {
+   "goal": "Ile to 56 razy 89? Podaj samą liczbę.",
+   "tape": [
+    "56",
+    "89"
+   ],
+   "answer": 4984,
+   "tape_text": [
+    "56",
+    "89"
+   ]
+  },
+  {
+   "goal": "Ile to 58 razy 72? Podaj samą liczbę.",
+   "tape": [
+    "58",
+    "72"
+   ],
+   "answer": 4176,
+   "tape_text": [
+    "58",
+    "72"
+   ]
+  },
+  {
+   "goal": "Ile to 27 razy 26? Podaj samą liczbę.",
+   "tape": [
+    "27",
+    "26"
+   ],
+   "answer": 702,
+   "tape_text": [
+    "27",
+    "26"
+   ]
+  },
+  {
+   "goal": "Ile to 74 razy 71? Podaj samą liczbę.",
+   "tape": [
+    "74",
+    "71"
+   ],
+   "answer": 5254,
+   "tape_text": [
+    "74",
+    "71"
+   ]
+  },
+  {
+   "goal": "Ile to 73 razy 73? Podaj samą liczbę.",
+   "tape": [
+    "73",
+    "73"
+   ],
+   "answer": 5329,
+   "tape_text": [
+    "73",
+    "73"
+   ]
+  },
+  {
+   "goal": "Ile to 51 razy 22? Podaj samą liczbę.",
+   "tape": [
+    "51",
+    "22"
+   ],
+   "answer": 1122,
+   "tape_text": [
+    "51",
+    "22"
+   ]
+  },
+  {
+   "goal": "Ile to 30 razy 25? Podaj samą liczbę.",
+   "tape": [
+    "30",
+    "25"
+   ],
+   "answer": 750,
+   "tape_text": [
+    "30",
+    "25"
+   ]
+  },
+  {
+   "goal": "Ile to 55 razy 45? Podaj samą liczbę.",
+   "tape": [
+    "55",
+    "45"
+   ],
+   "answer": 2475,
+   "tape_text": [
+    "55",
+    "45"
+   ]
+  },
+  {
+   "goal": "Ile to 73 razy 32? Podaj samą liczbę.",
+   "tape": [
+    "73",
+    "32"
+   ],
+   "answer": 2336,
+   "tape_text": [
+    "73",
+    "32"
+   ]
+  },
+  {
+   "goal": "Ile to 78 razy 14? Podaj samą liczbę.",
+   "tape": [
+    "78",
+    "14"
+   ],
+   "answer": 1092,
+   "tape_text": [
+    "78",
+    "14"
+   ]
+  },
+  {
+   "goal": "Ile to 38 razy 79? Podaj samą liczbę.",
+   "tape": [
+    "38",
+    "79"
+   ],
+   "answer": 3002,
+   "tape_text": [
+    "38",
+    "79"
+   ]
+  },
+  {
+   "goal": "Ile to 58 razy 30? Podaj samą liczbę.",
+   "tape": [
+    "58",
+    "30"
+   ],
+   "answer": 1740,
+   "tape_text": [
+    "58",
+    "30"
+   ]
+  },
+  {
+   "goal": "Ile to 81 razy 15? Podaj samą liczbę.",
+   "tape": [
+    "81",
+    "15"
+   ],
+   "answer": 1215,
+   "tape_text": [
+    "81",
+    "15"
+   ]
+  },
+  {
+   "goal": "Ile to 79 razy 50? Podaj samą liczbę.",
+   "tape": [
+    "79",
+    "50"
+   ],
+   "answer": 3950,
+   "tape_text": [
+    "79",
+    "50"
+   ]
+  },
+  {
+   "goal": "Ile to 94 razy 23? Podaj samą liczbę.",
+   "tape": [
+    "94",
+    "23"
+   ],
+   "answer": 2162,
+   "tape_text": [
+    "94",
+    "23"
+   ]
+  },
+  {
+   "goal": "Ile to 45 razy 78? Podaj samą liczbę.",
+   "tape": [
+    "45",
+    "78"
+   ],
+   "answer": 3510,
+   "tape_text": [
+    "45",
+    "78"
+   ]
+  },
+  {
+   "goal": "Ile to 58 razy 33? Podaj samą liczbę.",
+   "tape": [
+    "58",
+    "33"
+   ],
+   "answer": 1914,
+   "tape_text": [
+    "58",
+    "33"
+   ]
+  },
+  {
+   "goal": "Ile to 57 razy 40? Podaj samą liczbę.",
+   "tape": [
+    "57",
+    "40"
+   ],
+   "answer": 2280,
+   "tape_text": [
+    "57",
+    "40"
+   ]
+  },
+  {
+   "goal": "Ile to 80 razy 81? Podaj samą liczbę.",
+   "tape": [
+    "80",
+    "81"
+   ],
+   "answer": 6480,
+   "tape_text": [
+    "80",
+    "81"
+   ]
+  },
+  {
+   "goal": "Ile to 76 razy 54? Podaj samą liczbę.",
+   "tape": [
+    "76",
+    "54"
+   ],
+   "answer": 4104,
+   "tape_text": [
+    "76",
+    "54"
+   ]
+  },
+  {
+   "goal": "Ile to 93 razy 40? Podaj samą liczbę.",
+   "tape": [
+    "93",
+    "40"
+   ],
+   "answer": 3720,
+   "tape_text": [
+    "93",
+    "40"
+   ]
+  },
+  {
+   "goal": "Ile to 90 razy 36? Podaj samą liczbę.",
+   "tape": [
+    "90",
+    "36"
+   ],
+   "answer": 3240,
+   "tape_text": [
+    "90",
+    "36"
+   ]
+  },
+  {
+   "goal": "Ile to 42 razy 63? Podaj samą liczbę.",
+   "tape": [
+    "42",
+    "63"
+   ],
+   "answer": 2646,
+   "tape_text": [
+    "42",
+    "63"
+   ]
+  },
+  {
+   "goal": "Ile to 41 razy 37? Podaj samą liczbę.",
+   "tape": [
+    "41",
+    "37"
+   ],
+   "answer": 1517,
+   "tape_text": [
+    "41",
+    "37"
+   ]
+  },
+  {
+   "goal": "Ile to 78 razy 75? Podaj samą liczbę.",
+   "tape": [
+    "78",
+    "75"
+   ],
+   "answer": 5850,
+   "tape_text": [
+    "78",
+    "75"
+   ]
+  },
+  {
+   "goal": "Ile to 57 razy 15? Podaj samą liczbę.",
+   "tape": [
+    "57",
+    "15"
+   ],
+   "answer": 855,
+   "tape_text": [
+    "57",
+    "15"
+   ]
+  },
+  {
+   "goal": "Ile to 15 razy 47? Podaj samą liczbę.",
+   "tape": [
+    "15",
+    "47"
+   ],
+   "answer": 705,
+   "tape_text": [
+    "15",
+    "47"
+   ]
+  },
+  {
+   "goal": "Ile to 72 razy 45? Podaj samą liczbę.",
+   "tape": [
+    "72",
+    "45"
+   ],
+   "answer": 3240,
+   "tape_text": [
+    "72",
+    "45"
+   ]
+  },
+  {
+   "goal": "Ile to 36 razy 89? Podaj samą liczbę.",
+   "tape": [
+    "36",
+    "89"
+   ],
+   "answer": 3204,
+   "tape_text": [
+    "36",
+    "89"
+   ]
+  },
+  {
+   "goal": "Ile to 56 razy 69? Podaj samą liczbę.",
+   "tape": [
+    "56",
+    "69"
+   ],
+   "answer": 3864,
+   "tape_text": [
+    "56",
+    "69"
+   ]
+  },
+  {
+   "goal": "Ile to 56 razy 58? Podaj samą liczbę.",
+   "tape": [
+    "56",
+    "58"
+   ],
+   "answer": 3248,
+   "tape_text": [
+    "56",
+    "58"
+   ]
+  },
+  {
+   "goal": "Ile to 22 razy 40? Podaj samą liczbę.",
+   "tape": [
+    "22",
+    "40"
+   ],
+   "answer": 880,
+   "tape_text": [
+    "22",
+    "40"
+   ]
+  },
+  {
+   "goal": "Ile to 25 razy 41? Podaj samą liczbę.",
+   "tape": [
+    "25",
+    "41"
+   ],
+   "answer": 1025,
+   "tape_text": [
+    "25",
+    "41"
+   ]
+  },
+  {
+   "goal": "Ile to 72 razy 37? Podaj samą liczbę.",
+   "tape": [
+    "72",
+    "37"
+   ],
+   "answer": 2664,
+   "tape_text": [
+    "72",
+    "37"
+   ]
+  },
+  {
+   "goal": "Ile to 55 razy 38? Podaj samą liczbę.",
+   "tape": [
+    "55",
+    "38"
+   ],
+   "answer": 2090,
+   "tape_text": [
+    "55",
+    "38"
+   ]
+  },
+  {
+   "goal": "Ile to 73 razy 91? Podaj samą liczbę.",
+   "tape": [
+    "73",
+    "91"
+   ],
+   "answer": 6643,
+   "tape_text": [
+    "73",
+    "91"
+   ]
+  },
+  {
+   "goal": "Ile to 90 razy 12? Podaj samą liczbę.",
+   "tape": [
+    "90",
+    "12"
+   ],
+   "answer": 1080,
+   "tape_text": [
+    "90",
+    "12"
+   ]
+  },
+  {
+   "goal": "Ile to 73 razy 95? Podaj samą liczbę.",
+   "tape": [
+    "73",
+    "95"
+   ],
+   "answer": 6935,
+   "tape_text": [
+    "73",
+    "95"
+   ]
+  },
+  {
+   "goal": "Ile to 56 razy 94? Podaj samą liczbę.",
+   "tape": [
+    "56",
+    "94"
+   ],
+   "answer": 5264,
+   "tape_text": [
+    "56",
+    "94"
+   ]
+  },
+  {
+   "goal": "Ile to 22 razy 96? Podaj samą liczbę.",
+   "tape": [
+    "22",
+    "96"
+   ],
+   "answer": 2112,
+   "tape_text": [
+    "22",
+    "96"
+   ]
+  },
+  {
+   "goal": "Ile to 27 razy 61? Podaj samą liczbę.",
+   "tape": [
+    "27",
+    "61"
+   ],
+   "answer": 1647,
+   "tape_text": [
+    "27",
+    "61"
+   ]
+  },
+  {
+   "goal": "Ile to 37 razy 73? Podaj samą liczbę.",
+   "tape": [
+    "37",
+    "73"
+   ],
+   "answer": 2701,
+   "tape_text": [
+    "37",
+    "73"
+   ]
+  },
+  {
+   "goal": "Ile to 34 razy 67? Podaj samą liczbę.",
+   "tape": [
+    "34",
+    "67"
+   ],
+   "answer": 2278,
+   "tape_text": [
+    "34",
+    "67"
+   ]
+  }
+ ]
+}
