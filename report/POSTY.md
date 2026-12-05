@@ -1,6 +1,7 @@
 # Posty do pokazania kolegom
 
-Trzy wersje: LinkedIn (dłuższa), X (krótka), Discord/forum (techniczna).
+Cztery posty: LinkedIn (dłuższy), X (wątek), Discord cz. 1 (skąd się to wzięło)
+i Discord cz. 2 (wyniki, badanie, architektura). Każdy jest samodzielny.
 Wszystkie liczby są z raportu: [`RAPORT.md`](RAPORT.md) / [`RAPORT.html`](RAPORT.html).
 
 ---
@@ -48,23 +49,49 @@ Kod: github.com/PiotrStyla/slayer-tool-world
 
 ---
 
-## POST 3 — Discord / forum (≈1 400 znaków, techniczny)
+## POST 3 — Discord cz. 1: skąd się to wzięło (≈1 100 znaków)
 
-**Frozen Tape Modules na Slayerze 1.10 — co działa, co nie, co dalej**
+**Skąd się to wzięło: papier, który wstrzykuje wynik w model**
 
-Zmierzyłem arXiv 2611.00783 na `Slayer1B-1.10-Instruct-30.11` (4,00 GiB, sha256 zgodny z kartą), CPU 8 wątków, fp32. Zadania z `slayer-tool-world`.
+Wpadł mi papier *A Tool in the Forward Pass* (arXiv 2611.00783, Univ. Passau + IT:U Austria). Teza: wołanie narzędzia przez generowany tekst to narzut — model musi wypisać token po tokenie cały JSON, zanim w ogóle zacznie się liczyć.
 
-Co działa (held-out):
-• writer: hidden states → taśma, 50/50 na `pct`, `mul`, `mod`; kontrola z przemieszanymi etykietami 0/50
-• reduktor exact-code: 7/7 tape'owalnych zadań
-• reader, jeden symbol: 0,0% → 97,5% (39/40), generacja 10/10
-• bramka: 98,3% CV (57/58); jedyny miss to `chf` („kurs franka" wygląda jak pytanie o wiedzę)
-• end-to-end `pct`: 24,4 s vs 682 s przez `calc` (3 vs 48 tokenów)
+Ich alternatywa: zamiast generować, **wstrzyknąć wynik w forward pass**.
+• **writer** czyta hidden states modelu i wypisuje krótką symboliczną taśmę (np. operandy),
+• **moduł taśmowy** — osobno trenowany, potem zamrożony, ~64k parametrów — redukuje taśmę do jednego symbolu,
+• **reader** zamienia ten symbol na wektor i dodaje do stanu na ostatniej pozycji promptu.
 
-Co nie działa: reader karmiony **wartością** przy odpowiedziach wielocyfrowych. Cztery architektury, najlepsza 2/40 — GRU dopasowuje trening (CE 0,008) i nic nie przenosi. Powód: cyfry wyniku to funkcja piłokształtna z przeniesieniami.
+Testowali na `gemma-3-1b-it`: arytmetyka mod 10 i BBH „tracking shuffled objects". Na śledzeniu 750/750 poprawnych, przy ~1/10 czasu kernelowego vs wywołanie narzędzia. Sami zaznaczają ograniczenia: tasiemce, **jeden symbol** na wyjściu i nierozwiązany problem „kiedy w ogóle działać".
 
-Co działa zamiast tego: reader karmiony **cyframi** (`4,9,1`) — 40/40 teacher-forced, 4/4 w generacji. To 10-symbolowy alfabet, czyli dokładnie zakres z papieru.
+Mamy Slayera 1.10 Instruct i 18 zadań z prawdziwymi narzędziami — sprawdziłem, czy to działa na polskim 1B. Liczby w następnym poście.
 
-Do zrobienia: kwoty z przecinkiem (`171,20 zł`), tryb „tape" w `app/game.py`, bramka na pełnych 18 zadaniach, porównanie z `calc` na `eur`/`multi`.
+---
 
-Skrypty: `_run_tasks.py`, `_probe_writer.py`, `_tape_module.py`, `_tape_digits2.py`, `_gate.py`, `_tape_e2e.py`. Wyniki w `results/`, raport w `report/`.
+## POST 4 — Discord cz. 2: wyniki, badanie, architektura (≈1 550 znaków)
+
+**Slayer 1B + taśma: co wyszło i jak to zbudowane**
+
+**Setup.** `Slayer1B-1.10-Instruct-30.11` (4,00 GiB, sha256 zgodny z kartą), CPU 8 wątków, fp32, ~5,3 s/token. Zadania z repo `slayer-tool-world` (ChatML + Hermes tools, host waliduje wywołania).
+
+**Architektura** (host zamrożony, bez danych treningowych Fabryki):
+```
+prompt → hidden states (po lnf)
+  → writer : liniowy head per-token, etykiety = taśma     (uczony)
+  → reducer: exact code na taśmie (Decimal)                (kod, wariant "swap" z papieru)
+  → reader : MLP na cyfrach + pozycji → wektor 2048        (uczony)
+  → inject : + wektor w stan (ostatnia pozycja promptu / per pozycja odpowiedzi)
+```
+
+**Wyniki:**
+```
+writer, 3 szablony x 50 held-out    96–100%  (kontrola z przemieszaniem: 0%)
+exact code na poprawnej taśmie      7/7 zadań
+reader, jeden symbol (mod 0–12)     0,0% → 97,5%   (39/40)
+bramka "taśma vs odpowiedź wprost"  98,3%         (57/58, 6-fold CV)
+reader, wielocyfrowe: wartość       2/40
+reader, wielocyfrowe: cyfry         40/40, generacja 4/4
+pct end-to-end: taśma vs calc       24,4 s vs 682 s  (3 vs 48 tokenów)
+```
+
+**Co z tego wynika.** Mechanizm działa, ale zysk jest operacyjny, nie poznawczy: znika dekodowanie JSON-a (u mnie 64% generowanych tokenów), a wynik i tak liczy kod. Przy odpowiedziach wielocyfrowych reader musi dostawać **cyfry**, nie wartość — inaczej uczy się tabeli (GRU: CE 0,008 na treningu, 2/40 na held-out), bo funkcja cyfr wyniku jest piłokształtna.
+
+Kod, skrypty i surowe JSON-y: github.com/PiotrStyla/slayer-tool-world (`report/`, `results/`)
